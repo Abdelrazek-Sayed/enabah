@@ -84,6 +84,104 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* Cinematic Ken Burns full-bleed moving background animations for Hero Carousel */
+@keyframes kenburns-kaabah {
+  0% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.24) translate3d(0, -2%, 0);
+  }
+}
+
+@keyframes kenburns-arches {
+  0% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.16) translate3d(-2%, -1%, 0);
+  }
+}
+
+@keyframes kenburns-pasture {
+  0% {
+    transform: scale(1.06) translate3d(-2.5%, 0, 0);
+  }
+  100% {
+    transform: scale(1.2) translate3d(2.5%, -1.5%, 0);
+  }
+}
+
+@keyframes kenburns-water {
+  0% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.2) translate3d(2.5%, 1.5%, 0);
+  }
+}
+
+@keyframes kenburns-quran {
+  0% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.18) translate3d(-1.5%, 1%, 0);
+  }
+}
+
+@keyframes carousel-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.kb-kaabah {
+  transform-origin: 50% 48%;
+  animation: kenburns-kaabah 12s ease-out alternate infinite;
+  will-change: transform;
+}
+
+.kb-arches {
+  transform-origin: 50% 45%;
+  animation: kenburns-arches 12s ease-out alternate infinite;
+  will-change: transform;
+}
+
+.kb-pasture {
+  transform-origin: 55% 65%;
+  animation: kenburns-pasture 12s ease-out alternate infinite;
+  will-change: transform;
+}
+
+.kb-water {
+  transform-origin: 52% 52%;
+  animation: kenburns-water 12s ease-out alternate infinite;
+  will-change: transform;
+}
+
+.kb-quran {
+  transform-origin: 48% 50%;
+  animation: kenburns-quran 12s ease-out alternate infinite;
+  will-change: transform;
+}
+
+.kb-paused {
+  animation-play-state: paused !important;
+}
+
+.carousel-progress-bar {
+  transform-origin: left center;
+  animation: carousel-progress 7s linear forwards;
+}
+
+html[dir="rtl"] .carousel-progress-bar {
+  transform-origin: right center;
+}
+
 /* Subtle ceremonial print styling for Acceptance Deed & Certificates */
 @media print {
   header,

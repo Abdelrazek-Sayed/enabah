@@ -7,6 +7,7 @@ import {
   TestimonialItem,
 } from '../types';
 import heroMakkahImg from '../assets/images/hero_makkah_serene_1797856310307.jpg';
+import heroKaabahImg from '../assets/images/hero_kaabah_dawn.jpg';
 import umrahImg from '../assets/images/service_umrah_1797856310698.jpg';
 import udhiyahImg from '../assets/images/service_udhiyah_1797856312616.jpg';
 import waterWellImg from '../assets/images/service_water_well_1797856312655.jpg';
@@ -15,6 +16,7 @@ import shariaAdvisorImg from '../assets/images/sharia_advisor_portrait_179785631
 
 export const ASSETS = {
   heroMakkah: heroMakkahImg,
+  heroKaabah: heroKaabahImg,
   umrah: umrahImg,
   udhiyah: udhiyahImg,
   waterWell: waterWellImg,

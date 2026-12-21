@@ -3,17 +3,16 @@ import {
   ArrowLeft,
   ArrowRight,
   Award,
-  CheckCircle2,
   ClipboardCheck,
   FileSignature,
   Landmark,
-  QrCode,
   Scale,
   Video,
 } from 'lucide-react';
 import { ASSETS, SERVICES } from '../data/amanaData';
 import { Lang, PageRoute } from '../types';
 import { SmartImage } from '../components/SmartImage';
+import { HeroCarousel } from '../components/HeroCarousel';
 
 interface HomePageProps {
   lang: Lang;
@@ -57,105 +56,13 @@ export function HomePage({ lang, onNavigate, onSelectService }: HomePageProps) {
 
   return (
     <div className="flex flex-col">
-      {/* Hero Section */}
+      {/* Hero Carousel Section */}
       <section className="bg-light-surface-container-lowest border-b border-light-outline-variant">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
-          <div className="lg:col-span-7 flex flex-col justify-center gap-6">
-            <div className="inline-flex items-center gap-1.5 text-xs font-bold text-light-secondary w-fit">
-              <CheckCircle2 className="w-4 h-4 shrink-0" aria-hidden="true" />
-              <span>
-                {isAr
-                  ? 'عقد سلم شرعي وقانوني موثق'
-                  : isFr
-                    ? 'Contrat Salam Juridiquement Contraignant (عقد السلم)'
-                    : 'Legally Binding Salam Contract (عقد السلم)'}
-              </span>
-            </div>
-
-            <h1 className="font-display text-3xl sm:text-4xl lg:text-[46px] lg:leading-[1.15] font-bold text-light-on-surface text-balance tracking-tight">
-              {isAr
-                ? 'توكيل المناسك والأعمال الخيرية العالمية بموثوقية مؤسسية'
-                : isFr
-                  ? 'Déléguez vos Rites Sacrés et Dons avec une Certitude Institutionnelle'
-                  : 'Delegate Sacred Rituals & Global Charity with Institutional Certainty'}
-            </h1>
-
-            <p className="text-base sm:text-lg text-light-on-surface-variant leading-relaxed max-w-2xl">
-              {isAr
-                ? 'تربط أمانة المسلمين حول العالم بعلماء موثوقين وفرق إنسانية معتمدة—بدعم من الحوكمة البريطانية والإشراف الشرعي والتوثيق المرئي.'
-                : isFr
-                  ? 'Amana relie les musulmans du monde entier à des savants et équipes humanitaires agréés—avec gouvernance britannique et preuve vidéo horodatée.'
-                  : 'Amana connects Muslims worldwide to vetted scholars and humanitarian teams—backed by UK corporate governance, Sharia supervision, and timestamped video verification.'}
-            </p>
-
-            {/* Primary & Secondary CTAs */}
-            <div className="flex flex-wrap items-center gap-3 pt-1">
-              <button
-                type="button"
-                onClick={() => onNavigate('catalog')}
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-light-primary text-light-on-primary text-sm font-bold hover:bg-success transition-colors whitespace-nowrap"
-              >
-                <span>
-                  {isAr
-                    ? 'استكشف المناسك والخدمات'
-                    : isFr
-                      ? 'Explorer les Rites & Services'
-                      : 'Explore Rituals & Services'}
-                </span>
-                <ArrowIcon className="w-4 h-4" aria-hidden="true" />
-              </button>
-              <button
-                type="button"
-                onClick={() => onNavigate('verify')}
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-primary text-sm font-bold hover:bg-light-surface-container-low transition-colors whitespace-nowrap"
-              >
-                <QrCode className="w-4 h-4" aria-hidden="true" />
-                <span>
-                  {isAr
-                    ? 'التحقق من شهادة'
-                    : isFr
-                      ? 'Vérifier un Certificat'
-                      : 'Verify a Certificate'}
-                </span>
-              </button>
-            </div>
-          </div>
-
-          <div className="lg:col-span-5 flex flex-col">
-            <div className="flex-1 rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-low flex flex-col">
-              <div className="relative flex-1 min-h-[280px] sm:min-h-[340px]">
-                <SmartImage
-                  src={ASSETS.heroMakkah}
-                  alt="Serene marble colonnades in Makkah at dawn"
-                  className="w-full h-full object-cover"
-                  fallbackIcon="landmark"
-                  fallbackLabel="Makkah Al-Mukarramah"
-                />
-              </div>
-              <div className="p-5 bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-4">
-                <div className="flex flex-col">
-                  <span className="text-xs font-bold text-light-secondary">
-                    {isAr
-                      ? 'معيار الشفافية المباشر'
-                      : isFr
-                        ? 'Norme de transparence'
-                        : 'Live Transparency Standard'}
-                  </span>
-                  <span className="font-bold text-sm sm:text-base text-light-on-surface">
-                    {isAr
-                      ? 'توثيق مرئي وصكوك قابلة للتحقق 100%'
-                      : isFr
-                        ? 'Traçabilité vidéo & acte 100%'
-                        : '100% Video & Deed Traceability'}
-                  </span>
-                </div>
-                <span className="font-mono text-xs font-semibold text-light-primary bg-light-primary-container px-2.5 py-1 rounded tabular-nums whitespace-nowrap shrink-0">
-                  UK #14892034
-                </span>
-              </div>
-            </div>
-          </div>
-        </div>
+        <HeroCarousel
+          lang={lang}
+          onNavigate={onNavigate}
+          onSelectService={onSelectService}
+        />
 
         {/* Full-Width 4-Step End-to-End Journey Strip */}
         <div className="border-t border-light-outline-variant bg-light-surface">
