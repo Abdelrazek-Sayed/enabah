@@ -6,14 +6,20 @@ import {
   ReferralEntry,
   TestimonialItem,
 } from '../types';
+import heroMakkahImg from '../assets/images/hero_makkah_serene_1797856310307.jpg';
+import umrahImg from '../assets/images/service_umrah_1797856310698.jpg';
+import udhiyahImg from '../assets/images/service_udhiyah_1797856312616.jpg';
+import waterWellImg from '../assets/images/service_water_well_1797856312655.jpg';
+import quranImg from '../assets/images/service_quran_1797856312684.jpg';
+import shariaAdvisorImg from '../assets/images/sharia_advisor_portrait_1797856312700.jpg';
 
 export const ASSETS = {
-  heroMakkah: '/src/assets/images/hero_makkah_serene_1797856310307.jpg',
-  umrah: '/src/assets/images/service_umrah_1797856310698.jpg',
-  udhiyah: '/src/assets/images/service_udhiyah_1797856312616.jpg',
-  waterWell: '/src/assets/images/service_water_well_1797856312655.jpg',
-  quran: '/src/assets/images/service_quran_1797856312684.jpg',
-  shariaAdvisor: '/src/assets/images/sharia_advisor_portrait_1797856312700.jpg',
+  heroMakkah: heroMakkahImg,
+  umrah: umrahImg,
+  udhiyah: udhiyahImg,
+  waterWell: waterWellImg,
+  quran: quranImg,
+  shariaAdvisor: shariaAdvisorImg,
   gazaAid:
     'https://lh3.googleusercontent.com/aida/ALJJyrDj9UDtdpb_-TFkQ2e2TvscgafBzrfmUDwGcFuQnrCLUqwSoWPBlZZTipdC-sm-BgDAcCP2hxrCXBkNt8fLVK7_LcQZ6IRwYwTraFIS7VagcZJcMTDJqKKj3Jm3fhCv5GDF2Hlb2IOYu4ppg1So8jHo9Kk3JUfUO8F0KUI4KJfjFzQqHHG8d50O_dQXJvfrCTKsyY1f3RS4LuSD1m_4i-3zkN6TksAEvFZkyZ5ubdBohuOMXWGptYD9VnU',
 };
