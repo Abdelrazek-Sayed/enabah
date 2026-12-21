@@ -1,0 +1,596 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أمانة — الدفء المؤسسي الموثق (Concept: Ibadah Heritage Hybrid)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'forest-emerald': '#0B5D3B',
+            'deep-emerald': '#073D26',
+            'saffron-gold': '#F5B700',
+            'gold-ink': '#7A5C1D',
+            'warm-cream': '#F9F7F2',
+            'cream-card': '#F2EFE6',
+            'ink': '#14221B',
+            'ink-muted': '#4B5852',
+            'whatsapp': '#0D6E63',
+          },
+          fontFamily: {
+            'editorial': ['"Amiri"', '"Noto Serif"', 'serif'],
+            'arabic': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+            'mono': ['"Red Hat Mono"', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Noto+Serif:wght@600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-warm-cream text-ink font-arabic min-h-screen flex flex-col pb-24">
+
+  <!-- Top Trust & Institutional Utility Bar (Replaces Prayer Bar with Amana UK & Sharia Trust) -->
+  <div class="bg-deep-emerald text-white text-xs py-2.5 border-b border-forest-emerald">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-4">
+        <span class="inline-flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-sm text-saffron-gold" aria-hidden="true">verified</span>
+          <span data-i18n="topReg">شركة بريطانية مسجلة: UK #14892034</span>
+        </span>
+        <span class="hidden sm:inline text-white/50">|</span>
+        <span class="hidden sm:inline-flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-sm text-saffron-gold" aria-hidden="true">gavel</span>
+          <span data-i18n="topSharia">إشراف شرعي: الشيخ د. عبدالله الحارثي (عقد السَلَم)</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center gap-1 text-saffron-gold font-bold">
+          <span class="material-symbols-outlined text-sm" aria-hidden="true">videocam</span>
+          <span data-i18n="topVideo">توثيق فيديو بالاسم والرقم</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Header -->
+  <header class="bg-white border-b border-stone-200 sticky top-0 z-40 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between gap-3">
+      <a href="#" class="flex items-center gap-2.5 shrink-0">
+        <div class="w-10 h-10 rounded-xl bg-forest-emerald text-saffron-gold flex items-center justify-center">
+          <span class="material-symbols-outlined text-2xl" aria-hidden="true">mosque</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-editorial text-2xl font-bold text-deep-emerald leading-none" data-i18n="brand">أمانة · Amana</span>
+          <span class="hidden sm:block text-[11px] font-semibold text-gold-ink">الوكالة الشرعية الموثقة</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-ink">
+        <a href="#services" class="text-forest-emerald font-bold" data-i18n="navServices">خدماتنا العشر</a>
+        <a href="#about" class="hover:text-forest-emerald" data-i18n="navAbout">من نحن</a>
+        <a href="../partners-governance/PartnersGovernance.html" class="hover:text-forest-emerald" data-i18n="navPartners">الشركاء والحوكمة</a>
+        <a href="#testimonials" class="hover:text-forest-emerald" data-i18n="navReviews">شهادات عملائنا</a>
+        <a href="../certificate-verification/CertificateVerification.html" class="hover:text-forest-emerald" data-i18n="navVerify">التحقق من الشهادة</a>
+      </nav>
+
+      <div class="flex items-center gap-1.5 sm:gap-3 shrink-0 min-w-0">
+        <div class="inline-flex rounded-lg border border-stone-300 bg-warm-cream p-0.5 min-w-0">
+          <button type="button" onclick="setLang(&#39;ar&#39;)" data-lang="ar" class="px-1.5 sm:px-2.5 py-1 rounded text-xs font-bold bg-forest-emerald text-white">AR</button>
+          <button type="button" onclick="setLang(&#39;en&#39;)" data-lang="en" class="px-1.5 sm:px-2.5 py-1 rounded text-xs font-bold text-ink-muted">EN</button>
+          <button type="button" onclick="setLang(&#39;fr&#39;)" data-lang="fr" class="px-1.5 sm:px-2.5 py-1 rounded text-xs font-bold text-ink-muted">FR</button>
+        </div>
+        <a href="../customer-dashboard/CustomerDashboard.html" class="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2.5 rounded-full bg-saffron-gold text-ink text-xs sm:text-sm font-bold hover:opacity-90 transition-opacity">
+          <span class="material-symbols-outlined text-base" aria-hidden="true">person</span>
+          <span class="hidden sm:inline" data-i18n="navAccount">حسابي / طلباتي</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Section: Ibadah Arched Warmth + Amana Salam Contract Journey -->
+    <section class="bg-gradient-to-b from-deep-emerald to-forest-emerald text-white py-14 sm:py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 flex flex-col gap-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-amber-200 text-xs font-bold w-fit">
+            <span class="material-symbols-outlined text-sm" aria-hidden="true">workspace_premium</span>
+            <span data-i18n="heroBadge">عقد سَلَم شرعي ملزم · صك قبول فوري</span>
+          </div>
+
+          <h1 class="font-editorial text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-balance" data-i18n="heroTitle">
+            أدِّ نسكك وصدقاتك نيابةً عنك بأمانةٍ موثقة، من الاختيار حتى الفيديو والختم الرقمي.
+          </h1>
+
+          <p class="text-base sm:text-lg text-white/90 leading-relaxed max-w-2xl" data-i18n="heroSub">
+            منصة بريطانية متعددة اللغات تجمع بين الدفء الروحاني للعبادة والصرامة القانونية لعقد السَلَم؛ اختر النسك والبلد، استلم صك القبول فوراً، وتابع التنفيذ عبر واتساب حتى يصلك فيديو التوثيق بالاسم ورقم الطلب.
+          </p>
+
+          <!-- 4-Step Journey Strip -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-1">
+            <div class="bg-deep-emerald/70 border border-white/20 rounded-xl p-3 flex flex-col gap-1.5">
+              <span class="text-xs font-bold bg-saffron-gold text-ink px-2 py-0.5 rounded w-fit">01</span>
+              <span class="text-xs font-bold">اختر النسك والبلد</span>
+            </div>
+            <div class="bg-deep-emerald/70 border border-white/20 rounded-xl p-3 flex flex-col gap-1.5">
+              <span class="text-xs font-bold bg-saffron-gold text-ink px-2 py-0.5 rounded w-fit">02</span>
+              <span class="text-xs font-bold">ادفع بعقد السَلَم</span>
+            </div>
+            <div class="bg-deep-emerald/70 border border-white/20 rounded-xl p-3 flex flex-col gap-1.5">
+              <span class="text-xs font-bold bg-saffron-gold text-ink px-2 py-0.5 rounded w-fit">03</span>
+              <span class="text-xs font-bold">فيديو بالاسم والرقم</span>
+            </div>
+            <div class="bg-deep-emerald/70 border border-white/20 rounded-xl p-3 flex flex-col gap-1.5">
+              <span class="text-xs font-bold bg-saffron-gold text-ink px-2 py-0.5 rounded w-fit">04</span>
+              <span class="text-xs font-bold">شهادة QR موثقة</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#services" class="px-7 py-3.5 rounded-full bg-saffron-gold text-ink font-bold text-sm inline-flex items-center gap-2 hover:opacity-95 shadow-lg">
+              <span data-i18n="heroCta">استعرض الخدمات العشر</span>
+              <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_downward</span>
+            </a>
+            <a href="../partners-governance/PartnersGovernance.html" class="px-6 py-3.5 rounded-full border border-white/40 text-white font-bold text-sm hover:bg-white/10">
+              <span data-i18n="heroContract">اقرأ عقد السلم</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Ibadah-Style Arched Photo Composition + Circular Gold Seal -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative max-w-sm w-full">
+            <div class="rounded-t-full overflow-hidden border-4 border-saffron-gold/70 shadow-2xl bg-deep-emerald">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD7q4eohSzvhr6zT7G5s2jXrr2C-LZBGqpH4Rqhr3dYTec_Xz2IJ0p2TMzPe7Xe5XyOEKLpMSq38cfJ6r33PvoTFLogx_DVFhS71UyeNQ1yWsLNWEHQMrO1PBI28cXiC_-u54M7xhG9zMlPQ_3vsecOig8ixUc1gYaGDw_f2bYxdGtJq5dwPG9SCcixtt07u-ZXJoslHPt4mnVTAgvK2ZonU_afe2ysX_rZla1ntMtvZ2Fk1P09rgOjbHwvPA" alt="المسجد الحرام بمكة المكرمة" class="w-full h-96 object-cover" data-stitch-original-src="6afe9e0ebed20431===../../images/hero_makkah_serene.jpg">
+            </div>
+            <div class="absolute -bottom-5 right-4 left-4 bg-white text-ink rounded-2xl p-4 shadow-xl border border-stone-200 flex items-center justify-between gap-3">
+              <div>
+                <span class="text-xs font-bold text-gold-ink block">نموذج صك قبول الطلب</span>
+                <span class="font-mono text-sm font-bold text-deep-emerald">AMN-2026-UK-84920</span>
+              </div>
+              <div class="w-11 h-11 rounded-full bg-saffron-gold text-ink flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">verified</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 Pillars of Amana Trust (Adapted from Ibadah's 5 Pillars Icon Strip) -->
+    <section id="about" class="py-12 bg-white border-b border-stone-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-ink">ركائز الثقة المؤسسية</span>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-deep-emerald mt-1">لماذا يثق المسلمون حول العالم بمنصة أمانة؟</h2>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+          <div class="bg-warm-cream border border-stone-200 rounded-t-full rounded-b-2xl p-5 text-center flex flex-col items-center gap-3">
+            <div class="w-12 h-12 rounded-full bg-saffron-gold text-ink flex items-center justify-center">
+              <span class="material-symbols-outlined text-2xl" aria-hidden="true">description</span>
+            </div>
+            <h3 class="font-bold text-sm text-deep-emerald">عقد سَلَم موحّد</h3>
+            <p class="text-xs text-ink-muted">ثمن كامل معلوم عند التعاقد وفق معايير أيوفي</p>
+          </div>
+          <div class="bg-warm-cream border border-stone-200 rounded-t-full rounded-b-2xl p-5 text-center flex flex-col items-center gap-3">
+            <div class="w-12 h-12 rounded-full bg-saffron-gold text-ink flex items-center justify-center">
+              <span class="material-symbols-outlined text-2xl" aria-hidden="true">task_alt</span>
+            </div>
+            <h3 class="font-bold text-sm text-deep-emerald">صك قبول فوري</h3>
+            <p class="text-xs text-ink-muted">يصدر فور الدفع بحالة «جاري التنفيذ»</p>
+          </div>
+          <div class="bg-warm-cream border border-stone-200 rounded-t-full rounded-b-2xl p-5 text-center flex flex-col items-center gap-3">
+            <div class="w-12 h-12 rounded-full bg-saffron-gold text-ink flex items-center justify-center">
+              <span class="material-symbols-outlined text-2xl" aria-hidden="true">videocam</span>
+            </div>
+            <h3 class="font-bold text-sm text-deep-emerald">توثيق بالاسم</h3>
+            <p class="text-xs text-ink-muted">فيديو ميداني يحمل اسمك ورقم طلبك</p>
+          </div>
+          <div class="bg-warm-cream border border-stone-200 rounded-t-full rounded-b-2xl p-5 text-center flex flex-col items-center gap-3">
+            <div class="w-12 h-12 rounded-full bg-saffron-gold text-ink flex items-center justify-center">
+              <span class="material-symbols-outlined text-2xl" aria-hidden="true">qr_code_2</span>
+            </div>
+            <h3 class="font-bold text-sm text-deep-emerald">شهادة بختم QR</h3>
+            <p class="text-xs text-ink-muted">تحقق عام فوري مع حماية خصوصية العميل</p>
+          </div>
+          <div class="col-span-2 sm:col-span-1 bg-warm-cream border border-stone-200 rounded-t-full rounded-b-2xl p-5 text-center flex flex-col items-center gap-3">
+            <div class="w-12 h-12 rounded-full bg-saffron-gold text-ink flex items-center justify-center">
+              <span class="material-symbols-outlined text-2xl" aria-hidden="true">shield</span>
+            </div>
+            <h3 class="font-bold text-sm text-deep-emerald">خيارات التعذر الثلاثة</h3>
+            <p class="text-xs text-ink-muted">استرداد كامل أو تأجيل أو تحويل مضمون</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- All 10 Services Grid with Ibadah Arched Cards & Category Filters -->
+    <section id="services" class="py-14">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-gold-ink">مشروعاتنا وخدماتنا</span>
+            <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-deep-emerald mt-1">اختر النسك أو الصدقة للتوكيل الفوري (10 خدمات)</h2>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="filterServices(&#39;all&#39;)" data-filter="all" class="px-4 py-2 rounded-full bg-forest-emerald text-white text-xs font-bold">الكل (10)</button>
+            <button type="button" onclick="filterServices(&#39;ritual&#39;)" data-filter="ritual" class="px-4 py-2 rounded-full bg-white border border-stone-300 text-ink text-xs font-bold">المناسك والعبادات</button>
+            <button type="button" onclick="filterServices(&#39;expiation&#39;)" data-filter="expiation" class="px-4 py-2 rounded-full bg-white border border-stone-300 text-ink text-xs font-bold">الكفارات والإطعام</button>
+            <button type="button" onclick="filterServices(&#39;relief&#39;)" data-filter="relief" class="px-4 py-2 rounded-full bg-white border border-stone-300 text-ink text-xs font-bold">المشاريع والإغاثة</button>
+          </div>
+        </div>
+
+        <div id="services-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+          <!-- 1. Umrah -->
+          <article data-cat="ritual" class="service-card bg-white rounded-t-full rounded-b-2xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="relative h-44 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD8HQJUDa7hG6FfD2IimthhFf-tEuw0HRUlGvCqgt8NZWvTSpDivXsZaxQIemjjn3kqMbW_XoQAb3VB8241fwdCtX1R5SdemQc5sfaTMavwdgJV5bF9PjU1SL9l5diQ83iDYybct2Ir46JZVpBIdkkcptZIurA9n9CDU-2jnrt_jRL2miXhfCrgfm84w9Vp2tLGuiUgr4XBmkHSKuIxRIZ6yAx7fAUCup3I1xR2qhjodEvMR90vJpTS" alt="أداء العمرة" class="w-full h-full object-cover" data-stitch-original-src="7e4f4037d9f9841a===../../images/service_umrah.jpg">
+              <span class="absolute bottom-2 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-saffron-gold text-ink text-xs font-bold shadow">£280</span>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-3 text-center">
+              <div>
+                <h3 class="font-editorial text-xl font-bold text-deep-emerald">أداء العمرة</h3>
+                <p class="text-xs text-ink-muted mt-1">عمرة بدل موثقة من مكة المكرمة</p>
+              </div>
+              <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="w-full py-2 rounded-full bg-forest-emerald text-white text-xs font-bold hover:bg-deep-emerald">اطلب التوكيل</a>
+            </div>
+          </article>
+
+          <!-- 2. Udhiyah -->
+          <article data-cat="ritual" class="service-card bg-white rounded-t-full rounded-b-2xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="relative h-44 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDX0ySUSnbtQSXtr7joRvfBXivhltoA3lrtboGHV1ofzjhSdeNwIewPUx89JHMsmrGWicSBoiuQ2kAt8Un4Lgix9pCjgbe_WusTwHJfEmyvWkJTbhr5GYMNn5MIPUnGl1NxM3Z1Jy0hc63daXobH3L9in6KmTZ6M-PkcMJdIqxDCx2xLQkKprEJNWvt2HU56MXl1XYx0_GP4cHQOLthvKalmhH0dA5bIKWhJm0O23zf_XEVpZYSojS6yqo" alt="أضحية" class="w-full h-full object-cover" data-stitch-original-src="207423d0474da5bc===../../images/service_udhiyah.jpg">
+              <span class="absolute bottom-2 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-saffron-gold text-ink text-xs font-bold shadow">£145</span>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-3 text-center">
+              <div>
+                <h3 class="font-editorial text-xl font-bold text-deep-emerald">أضحية</h3>
+                <p class="text-xs text-ink-muted mt-1">ذبح وتوزيع في الوقت الشرعي</p>
+              </div>
+              <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="w-full py-2 rounded-full bg-forest-emerald text-white text-xs font-bold hover:bg-deep-emerald">اطلب التوكيل</a>
+            </div>
+          </article>
+
+          <!-- 3. Aqiqah -->
+          <article data-cat="ritual" class="service-card bg-white rounded-t-full rounded-b-2xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="relative h-44 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDX0ySUSnbtQSXtr7joRvfBXivhltoA3lrtboGHV1ofzjhSdeNwIewPUx89JHMsmrGWicSBoiuQ2kAt8Un4Lgix9pCjgbe_WusTwHJfEmyvWkJTbhr5GYMNn5MIPUnGl1NxM3Z1Jy0hc63daXobH3L9in6KmTZ6M-PkcMJdIqxDCx2xLQkKprEJNWvt2HU56MXl1XYx0_GP4cHQOLthvKalmhH0dA5bIKWhJm0O23zf_XEVpZYSojS6yqo" alt="عقيقة" class="w-full h-full object-cover" data-stitch-original-src="207423d0474da5bc===../../images/service_udhiyah.jpg">
+              <span class="absolute bottom-2 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-saffron-gold text-ink text-xs font-bold shadow">£145</span>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-3 text-center">
+              <div>
+                <h3 class="font-editorial text-xl font-bold text-deep-emerald">عقيقة</h3>
+                <p class="text-xs text-ink-muted mt-1">شكر المولود وتوثيق اسم الطفل</p>
+              </div>
+              <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="w-full py-2 rounded-full bg-forest-emerald text-white text-xs font-bold hover:bg-deep-emerald">اطلب التوكيل</a>
+            </div>
+          </article>
+
+          <!-- 4. Nadhr -->
+          <article data-cat="ritual" class="service-card bg-white rounded-t-full rounded-b-2xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="relative h-44 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCX2JX6o-MiRnFzfHg9g_N3RAc1TnAvwqDA8vHMy1Vpv_OBmasGFKOwzDzAqV7oxKtXpi9OtQ09AkueDE-bKK5x7JrYnyXsEWe7IwFcVRZD-lahJDGfJpO1qdKINg4vNXaJQSYLiiBJsr1bSh5Wtq6jusu77kMCw9-4biUx3Ehk1QOlPF753J7gACfpvqqwT3IbjtPzSGqOCQbbsHwt-0vkgzwdYaGyj4w6WWu2VTONGL_JK3qrQCPNaPfFaiY" alt="نذر" class="w-full h-full object-cover" data-stitch-original-src="9a314f8bf1f43d41===../../images/verification_thumb.jpg">
+              <span class="absolute bottom-2 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-saffron-gold text-ink text-xs font-bold shadow">£120</span>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-3 text-center">
+              <div>
+                <h3 class="font-editorial text-xl font-bold text-deep-emerald">نَذْر</h3>
+                <p class="text-xs text-ink-muted mt-1">وفاء بالنذر حسب شروطه الشرعية</p>
+              </div>
+              <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="w-full py-2 rounded-full bg-forest-emerald text-white text-xs font-bold hover:bg-deep-emerald">اطلب التوكيل</a>
+            </div>
+          </article>
+
+          <!-- 5. Fidyah -->
+          <article data-cat="expiation" class="service-card bg-white rounded-t-full rounded-b-2xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="relative h-44 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCX2JX6o-MiRnFzfHg9g_N3RAc1TnAvwqDA8vHMy1Vpv_OBmasGFKOwzDzAqV7oxKtXpi9OtQ09AkueDE-bKK5x7JrYnyXsEWe7IwFcVRZD-lahJDGfJpO1qdKINg4vNXaJQSYLiiBJsr1bSh5Wtq6jusu77kMCw9-4biUx3Ehk1QOlPF753J7gACfpvqqwT3IbjtPzSGqOCQbbsHwt-0vkgzwdYaGyj4w6WWu2VTONGL_JK3qrQCPNaPfFaiY" alt="فدية" class="w-full h-full object-cover" data-stitch-original-src="9a314f8bf1f43d41===../../images/verification_thumb.jpg">
+              <span class="absolute bottom-2 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-saffron-gold text-ink text-xs font-bold shadow">£30</span>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-3 text-center">
+              <div>
+                <h3 class="font-editorial text-xl font-bold text-deep-emerald">فدية</h3>
+                <p class="text-xs text-ink-muted mt-1">إطعام مسكين عن العجز عن الصيام</p>
+              </div>
+              <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="w-full py-2 rounded-full bg-forest-emerald text-white text-xs font-bold hover:bg-deep-emerald">اطلب التوكيل</a>
+            </div>
+          </article>
+
+          <!-- 6. Kaffarah -->
+          <article data-cat="expiation" class="service-card bg-white rounded-t-full rounded-b-2xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="relative h-44 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAbn81S7I_mzVHWci6Kan5fingmdO1V5PyrozbtzjArbCbusEGN43JxwPdtYhgAbpSAPTdY3ULp_IZTRAFkuBOsThIqdnr8rXTmhsQjgiT7qUFtcgONUjHb1DHpRbJZmnQ4yKQpMp_bDg_Z1GUve0qb8gZbh8ivTZTG9cgzVkYJFuzmpfIHE44jKdvZjVFPXivbRnzMCJajtnreRLLUptNK8HUyjCrXSAfdM2wZ6PB81F4V5oy_h8Y" alt="كفارة" class="w-full h-full object-cover" data-stitch-original-src="6cc5b7318b41af8c===../../images/service_quran.jpg">
+              <span class="absolute bottom-2 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-saffron-gold text-ink text-xs font-bold shadow">£60</span>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-3 text-center">
+              <div>
+                <h3 class="font-editorial text-xl font-bold text-deep-emerald">كفارة</h3>
+                <p class="text-xs text-ink-muted mt-1">كفارة اليمين أو الصيام لعشرة مساكين</p>
+              </div>
+              <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="w-full py-2 rounded-full bg-forest-emerald text-white text-xs font-bold hover:bg-deep-emerald">اطلب التوكيل</a>
+            </div>
+          </article>
+
+          <!-- 7. Feeding / Sadaqah -->
+          <article data-cat="expiation" class="service-card bg-white rounded-t-full rounded-b-2xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="relative h-44 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDj9UDtdpb_-TFkQ2e2TvscgafBzrfmUDwGcFuQnrCLUqwSoWPBlZZTipdC-sm-BgDAcCP2hxrCXBkNt8fLVK7_LcQZ6IRwYwTraFIS7VagcZJcMTDJqKKj3Jm3fhCv5GDF2Hlb2IOYu4ppg1So8jHo9Kk3JUfUO8F0KUI4KJfjFzQqHHG8d50O_dQXJvfrCTKsyY1f3RS4LuSD1m_4i-3zkN6TksAEvFZkyZ5ubdBohuOMXWGptYD9VnU" alt="إطعام صدقة" class="w-full h-full object-cover" data-stitch-original-src="902463708d0ab7e0===../../images/service_gaza_aid.jpg">
+              <span class="absolute bottom-2 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-saffron-gold text-ink text-xs font-bold shadow">£25</span>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-3 text-center">
+              <div>
+                <h3 class="font-editorial text-xl font-bold text-deep-emerald">إطعام «صدقة»</h3>
+                <p class="text-xs text-ink-muted mt-1">وجبات ساخنة للأسر المتعففة</p>
+              </div>
+              <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="w-full py-2 rounded-full bg-forest-emerald text-white text-xs font-bold hover:bg-deep-emerald">اطلب التوكيل</a>
+            </div>
+          </article>
+
+          <!-- 8. Water Wells -->
+          <article data-cat="relief" class="service-card bg-white rounded-t-full rounded-b-2xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="relative h-44 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCnn-38jtkIh0E1d5JSZFfKFRENL6_rnSe8_EAhdxypvL-4ABLh1XVvvAXR3Gpg9TwDtVruvemVsqfZnFuZNciqBDotCacCnQ9VogDg_H9S1H87fOrxocIO_xDIT6G1qhJqUnHfSzb5hAxQNVoqLJbDXzORfIGiSeitAGEIoYfIhifyHIAHBbnagnFg_07ic21JnsK7Kb6JeIVyk56oYbK7JML2KW4X58i20UXzJvIWh_XcPEi5S99niPNl2YA" alt="حفر آبار" class="w-full h-full object-cover" data-stitch-original-src="66542af705b8c3a1===../../images/service_water_well.jpg">
+              <span class="absolute bottom-2 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-saffron-gold text-ink text-xs font-bold shadow">£650</span>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-3 text-center">
+              <div>
+                <h3 class="font-editorial text-xl font-bold text-deep-emerald">حفر آبار</h3>
+                <p class="text-xs text-ink-muted mt-1">صدقة جارية بلوحة اسم وتوثيق GPS</p>
+              </div>
+              <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="w-full py-2 rounded-full bg-forest-emerald text-white text-xs font-bold hover:bg-deep-emerald">اطلب التوكيل</a>
+            </div>
+          </article>
+
+          <!-- 9. Quran Distribution -->
+          <article data-cat="relief" class="service-card bg-white rounded-t-full rounded-b-2xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="relative h-44 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAbn81S7I_mzVHWci6Kan5fingmdO1V5PyrozbtzjArbCbusEGN43JxwPdtYhgAbpSAPTdY3ULp_IZTRAFkuBOsThIqdnr8rXTmhsQjgiT7qUFtcgONUjHb1DHpRbJZmnQ4yKQpMp_bDg_Z1GUve0qb8gZbh8ivTZTG9cgzVkYJFuzmpfIHE44jKdvZjVFPXivbRnzMCJajtnreRLLUptNK8HUyjCrXSAfdM2wZ6PB81F4V5oy_h8Y" alt="توزيع مصاحف" class="w-full h-full object-cover" data-stitch-original-src="6cc5b7318b41af8c===../../images/service_quran.jpg">
+              <span class="absolute bottom-2 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-saffron-gold text-ink text-xs font-bold shadow">£18</span>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-3 text-center">
+              <div>
+                <h3 class="font-editorial text-xl font-bold text-deep-emerald">توزيع مصاحف</h3>
+                <p class="text-xs text-ink-muted mt-1">وقف مصاحف لحلقات التحفيظ</p>
+              </div>
+              <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="w-full py-2 rounded-full bg-forest-emerald text-white text-xs font-bold hover:bg-deep-emerald">اطلب التوكيل</a>
+            </div>
+          </article>
+
+          <!-- 10. Gaza Prosthetics -->
+          <article data-cat="relief" class="service-card bg-white rounded-t-full rounded-b-2xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+            <div class="relative h-44 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDj9UDtdpb_-TFkQ2e2TvscgafBzrfmUDwGcFuQnrCLUqwSoWPBlZZTipdC-sm-BgDAcCP2hxrCXBkNt8fLVK7_LcQZ6IRwYwTraFIS7VagcZJcMTDJqKKj3Jm3fhCv5GDF2Hlb2IOYu4ppg1So8jHo9Kk3JUfUO8F0KUI4KJfjFzQqHHG8d50O_dQXJvfrCTKsyY1f3RS4LuSD1m_4i-3zkN6TksAEvFZkyZ5ubdBohuOMXWGptYD9VnU" alt="أطراف صناعية لمصابي غزة" class="w-full h-full object-cover" data-stitch-original-src="902463708d0ab7e0===../../images/service_gaza_aid.jpg">
+              <span class="absolute bottom-2 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-saffron-gold text-ink text-xs font-bold shadow">£450</span>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between gap-3 text-center">
+              <div>
+                <h3 class="font-editorial text-xl font-bold text-deep-emerald">أطراف صناعية لغزة</h3>
+                <p class="text-xs text-ink-muted mt-1">إعادة تأهيل طبي موثق للمصابين</p>
+              </div>
+              <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="w-full py-2 rounded-full bg-forest-emerald text-white text-xs font-bold hover:bg-deep-emerald">اطلب التوكيل</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Urgent Campaign Split Banner (Inspired by Ibadah's Support Card) -->
+    <section class="bg-deep-emerald text-white py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 flex flex-col gap-4">
+          <span class="text-xs font-bold uppercase tracking-widest text-saffron-gold">حملة السَلَم العاجلة</span>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-bold leading-snug">
+            أطراف صناعية لمصابي غزة وسقيا الماء — بتوثيق مرئي كامل
+          </h2>
+          <p class="text-sm sm:text-base text-white/85 leading-relaxed max-w-xl text-balance">
+            يُدار التمويل عبر عقد سَلَم منفصل ومُراجع شرعياً، مع تسليم تقارير طبية ومقاطع توثيق حقيقية لكل متبرع.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="px-6 py-3 rounded-full bg-white text-deep-emerald text-xs font-bold">تعرف على الحكم الشرعي</a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="bg-forest-emerald border border-white/20 rounded-2xl p-6 sm:p-8 text-center flex flex-col gap-4 shadow-xl">
+            <span class="text-xs font-bold text-amber-200">نسبة تغطية الدفعة الحالية</span>
+            <div class="text-4xl font-bold font-mono">85%</div>
+            <div class="w-full h-3 rounded-full bg-deep-emerald overflow-hidden">
+              <div class="h-full bg-saffron-gold rounded-full" style="width: 85%;"></div>
+            </div>
+            <div class="flex items-center justify-between text-xs text-white/85">
+              <span>المُجمّع: £71,400</span>
+              <span>الهدف: £84,000</span>
+            </div>
+            <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="mt-2 w-full py-3.5 rounded-full bg-saffron-gold text-ink font-bold text-sm hover:opacity-95">
+              ساهم الآن بعقد السَلَم
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials (YouTube + Text) & Referral / Partners Strip -->
+    <section id="testimonials" class="py-14 bg-white border-b border-stone-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7 flex flex-col gap-5">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-gold-ink">شهادات عملائنا</span>
+            <h2 class="font-editorial text-3xl font-bold text-deep-emerald mt-1">تجارب موثقة على قناة يوتيوب ورسائل نصية</h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="bg-warm-cream border border-stone-200 rounded-2xl overflow-hidden flex flex-col">
+              <div class="relative h-36">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCX2JX6o-MiRnFzfHg9g_N3RAc1TnAvwqDA8vHMy1Vpv_OBmasGFKOwzDzAqV7oxKtXpi9OtQ09AkueDE-bKK5x7JrYnyXsEWe7IwFcVRZD-lahJDGfJpO1qdKINg4vNXaJQSYLiiBJsr1bSh5Wtq6jusu77kMCw9-4biUx3Ehk1QOlPF753J7gACfpvqqwT3IbjtPzSGqOCQbbsHwt-0vkgzwdYaGyj4w6WWu2VTONGL_JK3qrQCPNaPfFaiY" alt="فيديو شهادة عميل" class="w-full h-full object-cover" data-stitch-original-src="9a314f8bf1f43d41===../../images/verification_thumb.jpg">
+                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-deep-emerald text-white text-xs font-bold inline-flex items-center gap-1">
+                  <span class="material-symbols-outlined text-sm text-saffron-gold" aria-hidden="true">play_circle</span>
+                  YouTube
+                </span>
+              </div>
+              <div class="p-4">
+                <p class="text-xs font-bold text-deep-emerald">«وصلني فيديو الأضحية بالاسم خلال 4 ساعات عبر واتساب»</p>
+                <span class="text-[11px] text-ink-muted block mt-1">أحمد المنصور · لندن</span>
+              </div>
+            </div>
+
+            <div class="bg-warm-cream border border-stone-200 rounded-2xl p-5 flex flex-col justify-between">
+              <div>
+                <span class="inline-flex items-center gap-1 text-xs font-bold text-gold-ink mb-2">
+                  <span class="material-symbols-outlined text-sm" aria-hidden="true">format_quote</span>
+                  شهادة نصية موثقة
+                </span>
+                <p class="text-xs text-ink leading-relaxed">
+                  «اخترت عدم نشر الفيديو للخصوصية، واستلمت صك القبول والشهادة الرقمية برمز QR لتوثيق عمرة والدي.»
+                </p>
+              </div>
+              <span class="text-[11px] text-ink-muted mt-3 block">سارة بن علي · باريس</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Referral & Partners Card -->
+        <div class="lg:col-span-5 bg-warm-cream border border-stone-200 rounded-2xl p-6 flex flex-col gap-4">
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-ink">أرسل لصديق · نظام النقاط</span>
+          <h3 class="font-editorial text-2xl font-bold text-deep-emerald">شارك الأجر واحصل على خصومات</h3>
+          <p class="text-xs text-ink-muted leading-relaxed">
+            لكل عميل رابط إحالة خاص؛ عند تسجيل صديقك وشرائه أي نسك تحصل على نقاط تُخصم مباشرة من طلبك القادم.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="../customer-dashboard/CustomerDashboard.html" class="px-5 py-2.5 rounded-full bg-forest-emerald text-white text-xs font-bold">انسخ رابط الإحالة</a>
+            <a href="../partners-governance/PartnersGovernance.html" class="px-5 py-2.5 rounded-full border border-forest-emerald text-forest-emerald text-xs font-bold">بوابة المساجد والشركاء</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Complete Amana UK & Sharia Footer -->
+  <footer class="bg-deep-emerald text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 text-xs">
+      <div class="flex flex-col gap-2">
+        <span class="font-editorial text-xl font-bold text-saffron-gold">أمانة · Amana Delegation Services Ltd</span>
+        <p class="text-white/85">شركة مسجلة في المملكة المتحدة · رقم التسجيل: 14892034</p>
+        <p class="text-white/75">71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, UK</p>
+      </div>
+      <div class="flex flex-col gap-2">
+        <span class="font-bold text-saffron-gold">الحوكمة الشرعية</span>
+        <p class="text-white/85">المستشار الشرعي: الشيخ د. عبدالله الحارثي (عضو هيئة المعايير)</p>
+        <a href="../partners-governance/PartnersGovernance.html" class="underline font-bold text-saffron-gold w-fit">اقرأ نص عقد السلم كاملاً</a>
+      </div>
+      <div class="flex flex-col gap-2">
+        <span class="font-bold text-saffron-gold">روابط سريعة</span>
+        <div class="flex flex-wrap gap-4 text-white/85">
+          <a href="../certificate-verification/CertificateVerification.html" class="hover:underline">التحقق من الشهادة</a>
+          <a href="../partners-governance/PartnersGovernance.html" class="hover:underline">الأسئلة الشائعة</a>
+          <a href="../partners-governance/PartnersGovernance.html" class="hover:underline">الشروط والأحكام</a>
+          <a href="../partners-governance/PartnersGovernance.html" class="hover:underline">سياسة الخصوصية</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Persistent WhatsApp Support Widget -->
+  <div class="fixed bottom-6 left-6 z-50">
+    <a href="https://wa.me/442079460912" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-3 rounded-full bg-whatsapp text-white font-bold text-sm shadow-xl">
+      <span class="material-symbols-outlined text-lg" aria-hidden="true">chat</span>
+      <span>واتساب الدعم المباشر</span>
+    </a>
+  </div>
+
+  <script>
+    function filterServices(cat) {
+      document.querySelectorAll('.service-card').forEach(card => {
+        card.hidden = !(cat === 'all' || card.dataset.cat === cat);
+      });
+      document.querySelectorAll('[data-filter]').forEach(btn => {
+        const active = btn.dataset.filter === cat;
+        btn.className = active
+          ? 'px-4 py-2 rounded-full bg-forest-emerald text-white text-xs font-bold'
+          : 'px-4 py-2 rounded-full bg-white border border-stone-300 text-ink text-xs font-bold';
+      });
+    }
+
+    const i18n = {
+      ar: {
+        dir: 'rtl',
+        brand: 'أمانة · Amana',
+        topReg: 'شركة بريطانية مسجلة: UK #14892034',
+        topSharia: 'إشراف شرعي: الشيخ د. عبدالله الحارثي (عقد السَلَم)',
+        topVideo: 'توثيق فيديو بالاسم والرقم',
+        navServices: 'خدماتنا العشر',
+        navAbout: 'من نحن',
+        navPartners: 'الشركاء والحوكمة',
+        navReviews: 'شهادات عملائنا',
+        navVerify: 'التحقق من الشهادة',
+        navAccount: 'حسابي / طلباتي',
+        heroBadge: 'عقد سَلَم شرعي ملزم · صك قبول فوري',
+        heroTitle: 'أدِّ نسكك وصدقاتك نيابةً عنك بأمانةٍ موثقة، من الاختيار حتى الفيديو والختم الرقمي.',
+        heroSub: 'منصة بريطانية متعددة اللغات تجمع بين الدفء الروحاني للعبادة والصرامة القانونية لعقد السَلَم؛ اختر النسك والبلد، استلم صك القبول فوراً، وتابع التنفيذ عبر واتساب حتى يصلك فيديو التوثيق بالاسم ورقم الطلب.',
+        heroCta: 'استعرض الخدمات العشر',
+        heroContract: 'اقرأ عقد السلم'
+      },
+      en: {
+        dir: 'ltr',
+        brand: 'Amana · أمانة',
+        topReg: 'UK Registered Company: #14892034',
+        topSharia: 'Sharia Oversight: Sheikh Dr. Abdullah Al-Harthi (Salam)',
+        topVideo: 'Video Proof with Name & Order ID',
+        navServices: 'Our 10 Services',
+        navAbout: 'About Us',
+        navPartners: 'Partners & Governance',
+        navReviews: 'Testimonials',
+        navVerify: 'Verify Deed',
+        navAccount: 'My Account',
+        heroBadge: 'Binding Salam Contract · Instant Acceptance Deed',
+        heroTitle: 'Fulfill your sacred rituals & charities with verified trust, from selection to video & QR seal.',
+        heroSub: 'A UK-registered multilingual platform uniting spiritual warmth with binding Salam contract certainty. Choose your ritual, receive an instant deed, and track execution on WhatsApp.',
+        heroCta: 'Explore All 10 Services',
+        heroContract: 'Read Salam Contract'
+      },
+      fr: {
+        dir: 'ltr',
+        brand: 'Amana · أمانة',
+        topReg: 'Société britannique : UK #14892034',
+        topSharia: 'Supervision Charia : Cheikh Dr. Abdullah Al-Harthi',
+        topVideo: 'Preuve vidéo avec nom et n°',
+        navServices: 'Nos 10 Services',
+        navAbout: 'À propos',
+        navPartners: 'Partenaires & Gouvernance',
+        navReviews: 'Témoignages',
+        navVerify: 'Vérifier un acte',
+        navAccount: 'Mon Compte',
+        heroBadge: 'Contrat Salam contraignant · Acte immédiat',
+        heroTitle: 'Accomplissez vos rites et aumônes en toute confiance, jusqu’à la preuve vidéo et au sceau QR.',
+        heroSub: 'Une plateforme britannique multilingue alliant chaleur spirituelle et rigueur juridique du contrat Salam. Recevez votre acte dès le paiement et suivez l’exécution sur WhatsApp.',
+        heroCta: 'Découvrir les 10 services',
+        heroContract: 'Lire le contrat Salam'
+      }
+    };
+
+    function setLang(lang) {
+      const t = i18n[lang] || i18n.ar;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = t.dir;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.dataset.i18n;
+        if (t[key]) el.textContent = t[key];
+      });
+      document.querySelectorAll('[data-lang]').forEach(btn => {
+        const active = btn.dataset.lang === lang;
+        btn.className = active
+          ? 'px-2 sm:px-2.5 py-1 rounded text-xs font-bold bg-forest-emerald text-white'
+          : 'px-2 sm:px-2.5 py-1 rounded text-xs font-bold text-ink-muted';
+      });
+    }
+  </script>
+
+
+</body></html>

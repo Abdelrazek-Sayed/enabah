@@ -1,0 +1,327 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أمانة — التصميم التحريري المعماري (Concept: Architectural Editorial)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'stone-bg': '#F6F3EC',
+            'stone-card': '#FFFFFF',
+            'stone-line': '#D8D2C5',
+            'emerald-ink': '#0A3D2E',
+            'ink-dark': '#141B18',
+            'ink-muted': '#525A56',
+            'gold-accent': '#7A5C1D',
+            'whatsapp': '#0D6E63',
+          },
+          fontFamily: {
+            'editorial': ['"Amiri"', '"Noto Serif"', 'serif'],
+            'arabic': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+            'mono': ['"Red Hat Mono"', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Noto+Serif:wght@600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-stone-bg text-ink-dark font-arabic min-h-screen flex flex-col pb-24">
+
+  <!-- Minimal Architectural Top Bar -->
+  <header class="border-b border-stone-line bg-stone-bg sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-3 shrink-0">
+        <span class="font-editorial text-2xl font-bold text-emerald-ink tracking-tight" data-i18n="brand">أمانة · AMANA</span>
+        <span class="hidden sm:inline-block text-xs px-2 py-0.5 border border-stone-line text-ink-muted">UK #14892034</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold text-ink-dark">
+        <a href="#index" class="border-b-2 border-emerald-ink py-1 text-emerald-ink" data-i18n="navServices">فهرس المناسك</a>
+        <a href="#deed-preview" class="hover:text-emerald-ink" data-i18n="navDeed">نموذج الصك</a>
+        <a href="../certificate-verification/CertificateVerification.html" class="hover:text-emerald-ink" data-i18n="navVerify">التحقق العام</a>
+        <a href="../partners-governance/PartnersGovernance.html" class="hover:text-emerald-ink" data-i18n="navGov">الحوكمة والعلماء</a>
+      </nav>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <div class="inline-flex border border-stone-line bg-stone-card">
+          <button type="button" onclick="setLang(&#39;ar&#39;)" data-lang="ar" class="px-2.5 py-1 text-xs font-bold bg-emerald-ink text-white">AR</button>
+          <button type="button" onclick="setLang(&#39;en&#39;)" data-lang="en" class="px-2.5 py-1 text-xs font-bold text-ink-muted">EN</button>
+          <button type="button" onclick="setLang(&#39;fr&#39;)" data-lang="fr" class="px-2.5 py-1 text-xs font-bold text-ink-muted">FR</button>
+        </div>
+        <a href="../customer-dashboard/CustomerDashboard.html" class="px-4 py-2 bg-emerald-ink text-white text-sm font-bold hover:opacity-90">
+          <span class="hidden sm:inline" data-i18n="navAccount">حسابي</span>
+          <span class="sm:hidden material-symbols-outlined text-base" aria-hidden="true">person</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Editorial Split Hero: Typography Left + Interactive Live Deed Artifact Right -->
+    <section id="deed-preview" class="border-b border-stone-line">
+      <div class="max-w-7xl mx-auto px-4 sm:px-8 py-14 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-6 flex flex-col gap-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-accent" data-i18n="heroEyebrow">مؤسسة بريطانية مسجلة · إشراف شرعي مستقل</span>
+          <h1 class="font-editorial text-4xl sm:text-6xl font-bold leading-tight text-ink-dark text-balance" data-i18n="heroTitle">
+            ميثاق أمانة: حيث تلتقي العبادة بدقة التوثيق القانوني.
+          </h1>
+          <p class="text-base sm:text-lg text-ink-muted leading-relaxed max-w-prose" data-i18n="heroSub">
+            صُممت أمانة لتكون نقيضاً لمواقع التبرع التقليدية. كل طلب ينعقد عبر عقد سَلَم ملزم، ويُسلّم لك صك قبول رقمي فوري قبل أن تبدأ رحلة التوثيق المرئي.
+          </p>
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#index" class="px-6 py-3.5 bg-emerald-ink text-white font-bold text-sm inline-flex items-center gap-2 hover:opacity-90">
+              <span data-i18n="heroCta">استعرض فهرس الخدمات</span>
+              <span class="material-symbols-outlined text-base" aria-hidden="true">south</span>
+            </a>
+            <a href="../partners-governance/PartnersGovernance.html" class="px-6 py-3.5 border border-ink-dark text-ink-dark font-bold text-sm hover:bg-stone-card">
+              <span data-i18n="heroContract">اقرأ نص عقد السلم</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Live Interactive Acceptance Deed Preview (Replaces Generic Hero Photo) -->
+        <div class="lg:col-span-6">
+          <div class="bg-stone-card border border-ink-dark p-6 sm:p-8 flex flex-col gap-5 shadow-lg">
+            <div class="flex items-center justify-between border-b border-stone-line pb-4">
+              <div>
+                <span class="text-xs font-bold text-gold-accent uppercase block">نموذج حي · صك قبول الطلب</span>
+                <h2 class="font-editorial text-2xl font-bold text-emerald-ink">صك توكيل شرعي رقمي</h2>
+              </div>
+              <div class="w-12 h-12 border border-gold-accent flex items-center justify-center text-emerald-ink">
+                <span class="material-symbols-outlined text-2xl" aria-hidden="true">verified</span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4 text-sm">
+              <div class="p-3 bg-stone-bg border border-stone-line">
+                <span class="text-xs text-ink-muted block">رقم الصك المرجعي</span>
+                <span class="font-mono font-bold text-emerald-ink">AMN-2026-UK-84920</span>
+              </div>
+              <div class="p-3 bg-stone-bg border border-stone-line">
+                <span class="text-xs text-ink-muted block">صيغة التعاقد</span>
+                <span class="font-bold text-ink-dark">عقد سَلَم (AAOIFI #10)</span>
+              </div>
+              <div class="p-3 bg-stone-bg border border-stone-line">
+                <span class="text-xs text-ink-muted block">الجهة الضامنة</span>
+                <span class="font-bold text-ink-dark">Amana Services Ltd (UK)</span>
+              </div>
+              <div class="p-3 bg-stone-bg border border-stone-line">
+                <span class="text-xs text-ink-muted block">الإثبات الإلزامي</span>
+                <span class="font-bold text-emerald-ink">فيديو بالاسم + ختم QR</span>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-4 pt-2">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD7q4eohSzvhr6zT7G5s2jXrr2C-LZBGqpH4Rqhr3dYTec_Xz2IJ0p2TMzPe7Xe5XyOEKLpMSq38cfJ6r33PvoTFLogx_DVFhS71UyeNQ1yWsLNWEHQMrO1PBI28cXiC_-u54M7xhG9zMlPQ_3vsecOig8ixUc1gYaGDw_f2bYxdGtJq5dwPG9SCcixtt07u-ZXJoslHPt4mnVTAgvK2ZonU_afe2ysX_rZla1ntMtvZ2Fk1P09rgOjbHwvPA" alt="Makkah Al-Mukarramah" class="w-24 h-16 object-cover border border-stone-line shrink-0" data-stitch-original-src="6afe9e0ebed20431===../../images/hero_makkah_serene.jpg">
+              <p class="text-xs text-ink-muted leading-relaxed text-balance">
+                يصدر هذا الصك تلقائياً فور الدفع، ويضمن للموكِّل استرداد كامل رأس المال أو التأجيل أو التحويل في حال التعذر (خيارات التعذر الثلاثة).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Interactive Service Index (Click Row -> Live Detail Inspector) -->
+    <section id="index" class="max-w-7xl mx-auto px-4 sm:px-8 py-14 flex flex-col gap-8">
+      <div class="flex flex-wrap items-end justify-between gap-4 border-b border-stone-line pb-4">
+        <div>
+          <span class="text-xs font-bold text-gold-accent uppercase">فهرس الخدمات التفاعلي</span>
+          <h2 class="font-editorial text-3xl font-bold text-ink-dark">اختر النُّسك لمعاينة تفاصيل التنفيذ</h2>
+        </div>
+        <span class="text-xs font-mono text-ink-muted">06 SERVICES · SALAM VERIFIED</span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left: Clean Architectural List -->
+        <div class="lg:col-span-7 divide-y divide-stone-line border-t border-b border-stone-line">
+          <button type="button" onclick="selectService(&#39;umrah&#39;)" data-srv="umrah" class="w-full py-5 px-4 text-right flex items-center justify-between gap-4 bg-stone-card border-r-4 border-emerald-ink">
+            <div>
+              <span class="text-xs text-gold-accent font-bold block">01 · مكة المكرمة</span>
+              <span class="text-xl font-bold text-ink-dark">عمرة البدل الموثقة</span>
+            </div>
+            <span class="font-mono text-base font-bold text-emerald-ink tabular-nums">£280</span>
+          </button>
+
+          <button type="button" onclick="selectService(&#39;udhiyah&#39;)" data-srv="udhiyah" class="w-full py-5 px-4 text-right flex items-center justify-between gap-4 hover:bg-stone-card">
+            <div>
+              <span class="text-xs text-ink-muted font-bold block">02 · 14 دولة</span>
+              <span class="text-xl font-bold text-ink-dark">الأضحية والعقيقة والنذر</span>
+            </div>
+            <span class="font-mono text-base font-bold text-emerald-ink tabular-nums">£95</span>
+          </button>
+
+          <button type="button" onclick="selectService(&#39;well&#39;)" data-srv="well" class="w-full py-5 px-4 text-right flex items-center justify-between gap-4 hover:bg-stone-card">
+            <div>
+              <span class="text-xs text-ink-muted font-bold block">03 · صدقة جارية</span>
+              <span class="text-xl font-bold text-ink-dark">آبار المياه الشمسية</span>
+            </div>
+            <span class="font-mono text-base font-bold text-emerald-ink tabular-nums">£450</span>
+          </button>
+
+          <button type="button" onclick="selectService(&#39;gaza&#39;)" data-srv="gaza" class="w-full py-5 px-4 text-right flex items-center justify-between gap-4 hover:bg-stone-card">
+            <div>
+              <span class="text-xs text-ink-muted font-bold block">04 · إغاثة طبية</span>
+              <span class="text-xl font-bold text-ink-dark">أطراف صناعية وتأهيل — غزة</span>
+            </div>
+            <span class="font-mono text-base font-bold text-emerald-ink tabular-nums">£120</span>
+          </button>
+
+          <button type="button" onclick="selectService(&#39;quran&#39;)" data-srv="quran" class="w-full py-5 px-4 text-right flex items-center justify-between gap-4 hover:bg-stone-card">
+            <div>
+              <span class="text-xs text-ink-muted font-bold block">05 · وقف علمي</span>
+              <span class="text-xl font-bold text-ink-dark">توزيع المصاحف والفدية والكفارة</span>
+            </div>
+            <span class="font-mono text-base font-bold text-emerald-ink tabular-nums">£25</span>
+          </button>
+        </div>
+
+        <!-- Right: Live Service Preview Frame -->
+        <div class="lg:col-span-5 bg-stone-card border border-stone-line p-6 flex flex-col gap-5">
+          <img id="srv-img" src="https://lh3.googleusercontent.com/aida/ALJJyrD8HQJUDa7hG6FfD2IimthhFf-tEuw0HRUlGvCqgt8NZWvTSpDivXsZaxQIemjjn3kqMbW_XoQAb3VB8241fwdCtX1R5SdemQc5sfaTMavwdgJV5bF9PjU1SL9l5diQ83iDYybct2Ir46JZVpBIdkkcptZIurA9n9CDU-2jnrt_jRL2miXhfCrgfm84w9Vp2tLGuiUgr4XBmkHSKuIxRIZ6yAx7fAUCup3I1xR2qhjodEvMR90vJpTS" alt="Selected Service" class="w-full h-52 object-cover border border-stone-line" data-stitch-original-src="7e4f4037d9f9841a===../../images/service_umrah.jpg">
+          <div class="flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span id="srv-loc" class="text-xs font-bold text-gold-accent uppercase">مكة المكرمة · تنفيذ فوري</span>
+              <span id="srv-price" class="font-mono text-xl font-bold text-emerald-ink tabular-nums">£280.00</span>
+            </div>
+            <h3 id="srv-title" class="font-editorial text-2xl font-bold text-ink-dark">عمرة البدل الموثقة</h3>
+            <p id="srv-desc" class="text-sm text-ink-muted leading-relaxed">
+              تُؤدى عن المتوفى أو العاجز بواسطة طلبة علم مقيمين في مكة المكرمة، مع إرسال مقاطع فيديو عند الميقات والطواف تحمل اسم المستفيد ورقم الصك.
+            </p>
+          </div>
+          <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="w-full py-3 bg-emerald-ink text-white font-bold text-sm text-center hover:opacity-90">
+            بدء التوكيل وإصدار الصك
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Architectural Footer -->
+  <footer class="border-t border-stone-line bg-stone-card py-10 pb-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 flex flex-wrap items-center justify-between gap-4 text-xs text-ink-muted">
+      <p>Amana Delegation Services Ltd · 71-75 Shelton Street, London · UK Co. No. 14892034 · المستشار الشرعي: الشيخ د. عبدالله الحارثي</p>
+      <div class="flex items-center gap-4">
+        <a href="../partners-governance/PartnersGovernance.html" class="text-emerald-ink font-bold underline">عقد السلم</a>
+        <a href="../certificate-verification/CertificateVerification.html" class="text-emerald-ink font-bold underline">التحقق من الشهادات</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Persistent WhatsApp Widget -->
+  <div class="fixed bottom-6 left-6 z-50">
+    <a href="https://wa.me/442079460912" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-3 rounded-full bg-whatsapp text-white font-bold text-sm shadow-lg">
+      <span class="material-symbols-outlined text-lg" aria-hidden="true">chat</span>
+      <span>تواصل واتساب</span>
+    </a>
+  </div>
+
+  <script data-stitch-original-script="7e4f4037d9f9841a===../../images/service_umrah.jpg|||207423d0474da5bc===../../images/service_udhiyah.jpg|||66542af705b8c3a1===../../images/service_water_well.jpg|||902463708d0ab7e0===../../images/service_gaza_aid.jpg|||6cc5b7318b41af8c===../../images/service_quran.jpg">
+    const services = {
+      umrah: {
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrD8HQJUDa7hG6FfD2IimthhFf-tEuw0HRUlGvCqgt8NZWvTSpDivXsZaxQIemjjn3kqMbW_XoQAb3VB8241fwdCtX1R5SdemQc5sfaTMavwdgJV5bF9PjU1SL9l5diQ83iDYybct2Ir46JZVpBIdkkcptZIurA9n9CDU-2jnrt_jRL2miXhfCrgfm84w9Vp2tLGuiUgr4XBmkHSKuIxRIZ6yAx7fAUCup3I1xR2qhjodEvMR90vJpTS',
+        loc: 'مكة المكرمة · تنفيذ فوري',
+        price: '£280.00',
+        title: 'عمرة البدل الموثقة',
+        desc: 'تُؤدى عن المتوفى أو العاجز بواسطة طلبة علم مقيمين في مكة المكرمة، مع إرسال مقاطع فيديو عند الميقات والطواف تحمل اسم المستفيد ورقم الصك.'
+      },
+      udhiyah: {
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrDX0ySUSnbtQSXtr7joRvfBXivhltoA3lrtboGHV1ofzjhSdeNwIewPUx89JHMsmrGWicSBoiuQ2kAt8Un4Lgix9pCjgbe_WusTwHJfEmyvWkJTbhr5GYMNn5MIPUnGl1NxM3Z1Jy0hc63daXobH3L9in6KmTZ6M-PkcMJdIqxDCx2xLQkKprEJNWvt2HU56MXl1XYx0_GP4cHQOLthvKalmhH0dA5bIKWhJm0O23zf_XEVpZYSojS6yqo',
+        loc: '14 دولة · ذبح وتوزيع موثق',
+        price: '£95.00',
+        title: 'الأضحية والعقيقة والنذر',
+        desc: 'اختر الدولة ونوع الأضحية مع فحص بيطري مسبق وتوثيق مرئي للحظة الذبح باسمك واسم عائلتك.'
+      },
+      well: {
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrCnn-38jtkIh0E1d5JSZFfKFRENL6_rnSe8_EAhdxypvL-4ABLh1XVvvAXR3Gpg9TwDtVruvemVsqfZnFuZNciqBDotCacCnQ9VogDg_H9S1H87fOrxocIO_xDIT6G1qhJqUnHfSzb5hAxQNVoqLJbDXzORfIGiSeitAGEIoYfIhifyHIAHBbnagnFg_07ic21JnsK7Kb6JeIVyk56oYbK7JML2KW4X58i20UXzJvIWh_XcPEi5S99niPNl2YA',
+        loc: 'شرق أفريقيا · صدقة جارية',
+        price: '£450.00',
+        title: 'آبار المياه الشمسية',
+        desc: 'حفر بئر مجتمعي مزود بمضخة شمسية ولوحة نحاسية باسم المتبرع وإحداثيات GPS للتحقق العام.'
+      },
+      gaza: {
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrDj9UDtdpb_-TFkQ2e2TvscgafBzrfmUDwGcFuQnrCLUqwSoWPBlZZTipdC-sm-BgDAcCP2hxrCXBkNt8fLVK7_LcQZ6IRwYwTraFIS7VagcZJcMTDJqKKj3Jm3fhCv5GDF2Hlb2IOYu4ppg1So8jHo9Kk3JUfUO8F0KUI4KJfjFzQqHHG8d50O_dQXJvfrCTKsyY1f3RS4LuSD1m_4i-3zkN6TksAEvFZkyZ5ubdBohuOMXWGptYD9VnU',
+        loc: 'غزة · عيادات التأهيل',
+        price: '£120.00',
+        title: 'أطراف صناعية وتأهيل — غزة',
+        desc: 'مساهمة مباشرة في تركيب الأطراف الصناعية للمصابين مع تقارير طبية وصك تسليم موثق.'
+      },
+      quran: {
+        img: 'https://lh3.googleusercontent.com/aida/ALJJyrAbn81S7I_mzVHWci6Kan5fingmdO1V5PyrozbtzjArbCbusEGN43JxwPdtYhgAbpSAPTdY3ULp_IZTRAFkuBOsThIqdnr8rXTmhsQjgiT7qUFtcgONUjHb1DHpRbJZmnQ4yKQpMp_bDg_Z1GUve0qb8gZbh8ivTZTG9cgzVkYJFuzmpfIHE44jKdvZjVFPXivbRnzMCJajtnreRLLUptNK8HUyjCrXSAfdM2wZ6PB81F4V5oy_h8Y',
+        loc: 'حلقات التحفيظ · وقف علمي',
+        price: '£25.00',
+        title: 'توزيع المصاحف والفدية والكفارة',
+        desc: 'توصيل مصاحف مطبوعة بالمدينة المنورة أو إطعام مساكين الفدية والكفارة خلال 48 ساعة.'
+      }
+    };
+
+    function selectService(key) {
+      const s = services[key];
+      if (!s) return;
+      document.getElementById('srv-img').src = s.img;
+      document.getElementById('srv-loc').textContent = s.loc;
+      document.getElementById('srv-price').textContent = s.price;
+      document.getElementById('srv-title').textContent = s.title;
+      document.getElementById('srv-desc').textContent = s.desc;
+      document.querySelectorAll('[data-srv]').forEach(btn => {
+        const active = btn.getAttribute('data-srv') === key;
+        btn.className = active
+          ? 'w-full py-5 px-4 text-right flex items-center justify-between gap-4 bg-stone-card border-r-4 border-emerald-ink'
+          : 'w-full py-5 px-4 text-right flex items-center justify-between gap-4 hover:bg-stone-card';
+      });
+    }
+
+    const i18n = {
+      ar: {
+        brand: 'أمانة · AMANA',
+        navServices: 'فهرس المناسك', navDeed: 'نموذج الصك', navVerify: 'التحقق العام', navGov: 'الحوكمة والعلماء', navAccount: 'حسابي',
+        heroEyebrow: 'مؤسسة بريطانية مسجلة · إشراف شرعي مستقل',
+        heroTitle: 'ميثاق أمانة: حيث تلتقي العبادة بدقة التوثيق القانوني.',
+        heroSub: 'صُممت أمانة لتكون نقيضاً لمواقع التبرع التقليدية. كل طلب ينعقد عبر عقد سَلَم ملزم، ويُسلّم لك صك قبول رقمي فوري قبل أن تبدأ رحلة التوثيق المرئي.',
+        heroCta: 'استعرض فهرس الخدمات', heroContract: 'اقرأ نص عقد السلم'
+      },
+      en: {
+        brand: 'AMANA · أمانة',
+        navServices: 'Ritual Index', navDeed: 'Sample Deed', navVerify: 'Public Registry', navGov: 'Governance', navAccount: 'Account',
+        heroEyebrow: 'UK Registered Trust · Independent Sharia Board',
+        heroTitle: 'The Amana Covenant: Sacred Rituals Meet Legal Precision.',
+        heroSub: 'Designed as the antithesis of generic charity portals. Every delegation is bound by a Salam Contract with an instant digital deed.',
+        heroCta: 'Browse Ritual Index', heroContract: 'Read Salam Contract'
+      },
+      fr: {
+        brand: 'AMANA · أمانة',
+        navServices: 'Index des Rites', navDeed: 'Acte Modèle', navVerify: 'Registre Public', navGov: 'Gouvernance', navAccount: 'Compte',
+        heroEyebrow: 'Fiducie Britannique · Conseil Charia Indépendant',
+        heroTitle: 'Le Pacte Amana : Rites Sacrés et Précision Juridique.',
+        heroSub: 'Conçu à l’opposé des sites caritatifs classiques. Chaque délégation est régie par un Contrat Salam avec acte numérique immédiat.',
+        heroCta: 'Parcourir l’Index', heroContract: 'Lire le Contrat Salam'
+      }
+    };
+
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.querySelectorAll('[data-lang]').forEach(b => {
+        const active = b.getAttribute('data-lang') === lang;
+        b.className = active
+          ? 'px-2.5 py-1 text-xs font-bold bg-emerald-ink text-white'
+          : 'px-2.5 py-1 text-xs font-bold text-ink-muted';
+      });
+      const d = i18n[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (d[k]) el.textContent = d[k];
+      });
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-emerald: #0D4F3C;
+  --color-warm-sand: #F9F7F2;
+  --color-muted-gold: #C5A059;
+  --color-charcoal: #1E293B;
+  --color-whatsapp-green: #0E7165;
+  --color-on-whatsapp-green: #FFFFFF;
+  --color-success: #0F503D;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #C0FEE3;
+  --color-on-success-container: #002117;
+  --color-warning: #775A19;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FFEFD7;
+  --color-on-warning-container: #261900;
+  --color-light-primary: #0D4F3C;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #B2F0D5;
+  --color-light-on-primary-container: #002117;
+  --color-light-secondary: #775A19;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFEFD7;
+  --color-light-on-secondary-container: #261900;
+  --color-light-surface: #F9F7F2;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F2F1EC;
+  --color-light-surface-container: #E4E2DD;
+  --color-light-on-surface: #1E293B;
+  --color-light-on-surface-variant: #474744;
+  --color-light-outline: #777773;
+  --color-light-outline-variant: #C8C6C2;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+
+  --font-display: "Noto Serif", Georgia, serif;
+  --font-headline: "Noto Serif", Georgia, serif;
+  --font-title: "Lato", system-ui, sans-serif;
+  --font-body: "Lato", system-ui, sans-serif;
+  --font-label: "Lato", system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, monospace;
+  --font-arabic: "IBM Plex Sans Arabic", "Lato", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F9F7F2;
+    color: #1E293B;
+  }
+
+  html[dir="rtl"] body {
+    font-family: "IBM Plex Sans Arabic", "Lato", sans-serif;
+  }
+
+  html[dir="rtl"] .font-headline,
+  html[dir="rtl"] .font-display {
+    font-family: "IBM Plex Sans Arabic", "Noto Serif", serif;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    outline-color: #0D4F3C;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle ceremonial print styling for Acceptance Deed & Certificates */
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}

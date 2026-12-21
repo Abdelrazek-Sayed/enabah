@@ -1,0 +1,337 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لوحة الإدارة ومولّد الشهادات — Amana (أمانة)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f243b4ed70c0befe===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-emerald': '#0D4F3C',
+        'warm-sand': '#F9F7F2',
+        'muted-gold': '#C5A059',
+        'charcoal': '#1E293B',
+        'whatsapp-green': '#128C7E',
+        'on-whatsapp-green': '#121212',
+        'success': '#0F503D',
+        'on-success': '#FFFFFF',
+        'success-container': '#C0FEE3',
+        'on-success-container': '#002117',
+        'warning': '#775A19',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEFD7',
+        'on-warning-container': '#261900',
+        'light-primary': '#0D4F3C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B2F0D5',
+        'light-on-primary-container': '#002117',
+        'light-secondary': '#775A19',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEFD7',
+        'light-on-secondary-container': '#261900',
+        'light-surface': '#F9F7F2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F1EC',
+        'light-surface-container': '#E4E2DD',
+        'light-on-surface': '#1E293B',
+        'light-on-surface-variant': '#474744',
+        'light-outline': '#777773',
+        'light-outline-variant': '#C8C6C2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif"', 'sans-serif'],
+        'headline': ['"Noto Serif"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Red+Hat+Mono:wght@500&amp;family=IBM+Plex+Sans+Arabic:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    html[dir="rtl"] body { font-family: 'IBM Plex Sans Arabic', 'Lato', sans-serif; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col pb-24">
+
+  <!-- Admin Top Bar -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg h-20 flex items-center justify-between gap-gutter-sm">
+      <a href="../amana-homepage/AmanaHomepage.html" class="flex items-center gap-gutter-sm shrink-0">
+        <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">admin_panel_settings</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-light-primary leading-none">Amana Ops | إدارة أمانة</span>
+          <span class="hidden sm:block font-body text-label-sm text-light-on-surface-variant">Execution &amp; Certificate Console</span>
+        </div>
+      </a>
+
+      <nav aria-label="Admin navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="AdminOperations.html" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1">متابعة الطلبات</a>
+        <a href="#cert-gen" class="font-label text-label-lg text-light-on-surface hover:text-light-primary">مولّد الشهادات</a>
+        <a href="../certificate-verification/CertificateVerification.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary">بوابة التحقق</a>
+        <a href="../partners-governance/PartnersGovernance.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary">الشركاء</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0 min-w-0">
+        <div role="group" aria-label="Language switcher" class="inline-flex items-center rounded border border-light-outline-variant bg-light-surface p-0.5 min-w-0">
+          <button type="button" onclick="setLang(&#39;ar&#39;)" data-lang-btn="ar" class="px-1.5 sm:px-2 py-1 rounded-sm font-label text-label-sm bg-light-primary text-light-on-primary">AR</button>
+          <button type="button" onclick="setLang(&#39;en&#39;)" data-lang-btn="en" class="px-1.5 sm:px-2 py-1 rounded-sm font-label text-label-sm text-light-on-surface-variant">EN</button>
+          <button type="button" onclick="setLang(&#39;fr&#39;)" data-lang-btn="fr" class="px-1.5 sm:px-2 py-1 rounded-sm font-label text-label-sm text-light-on-surface-variant">FR</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+    <!-- KPI Summary -->
+    <section class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg">
+        <span class="font-label text-label-sm text-light-on-surface-variant block">طلبات قيد التنفيذ</span>
+        <span class="font-headline text-headline-lg text-light-primary tabular-nums">42</span>
+      </div>
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg">
+        <span class="font-label text-label-sm text-light-on-surface-variant block">بانتظار رفع الفيديو</span>
+        <span class="font-headline text-headline-lg text-light-secondary tabular-nums">11</span>
+      </div>
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg">
+        <span class="font-label text-label-sm text-light-on-surface-variant block">شهادات صادرة اليوم</span>
+        <span class="font-headline text-headline-lg text-light-primary tabular-nums">28</span>
+      </div>
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg">
+        <span class="font-label text-label-sm text-light-on-surface-variant block">إشعارات واتساب المرسلة</span>
+        <span class="font-headline text-headline-lg text-light-on-surface tabular-nums">154</span>
+      </div>
+    </section>
+
+    <!-- Orders Execution Table -->
+    <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div>
+          <span class="font-label text-label-sm text-light-secondary uppercase">العمليات الميدانية</span>
+          <h1 class="font-headline text-headline-md text-light-on-surface mt-1">متابعة الطلبات وتحديث مراحل التنفيذ</h1>
+        </div>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-start border-collapse text-body-sm">
+          <thead>
+            <tr class="border-b border-light-outline-variant text-light-on-surface-variant font-label text-label-sm">
+              <th class="py-3 px-3 text-start">رقم الطلب</th>
+              <th class="py-3 px-3 text-start">النسك / البلد</th>
+              <th class="py-3 px-3 text-start">العميل</th>
+              <th class="py-3 px-3 text-start">مرحلة التنفيذ</th>
+              <th class="py-3 px-3 text-start">الوسائط والختم</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-light-outline-variant">
+            <tr>
+              <td class="py-3 px-3 font-mono font-bold text-light-primary">AMN-2026-84920</td>
+              <td class="py-3 px-3">أضحية · السودان</td>
+              <td class="py-3 px-3">طارق المنصور</td>
+              <td class="py-3 px-3">
+                <select class="rounded border-light-outline-variant bg-light-surface text-body-sm py-1">
+                  <option>تم الذبح والتوزيع</option>
+                  <option selected>بانتظار رفع الفيديو</option>
+                  <option>مكتمل + صدرت الشهادة</option>
+                </select>
+              </td>
+              <td class="py-3 px-3">
+                <button type="button" onclick="selectOrder(&#39;AMN-2026-84920&#39;,&#39;أضحية&#39;,&#39;السودان&#39;,&#39;طارق المنصور&#39;)" class="px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-sm">رفع الوسائط وإصدار شهادة</button>
+              </td>
+            </tr>
+            <tr>
+              <td class="py-3 px-3 font-mono font-bold text-light-primary">AMN-2026-84955</td>
+              <td class="py-3 px-3">عمرة البدل · مكة المكرمة</td>
+              <td class="py-3 px-3">سارة بن علي</td>
+              <td class="py-3 px-3">
+                <select class="rounded border-light-outline-variant bg-light-surface text-body-sm py-1">
+                  <option selected>جاري التنفيذ (الإحرام)</option>
+                  <option>بانتظار رفع الفيديو</option>
+                  <option>مكتمل + صدرت الشهادة</option>
+                </select>
+              </td>
+              <td class="py-3 px-3">
+                <button type="button" onclick="selectOrder(&#39;AMN-2026-84955&#39;,&#39;عمرة البدل&#39;,&#39;مكة المكرمة&#39;,&#39;سارة بن علي&#39;)" class="px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-sm">رفع الوسائط وإصدار شهادة</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Media Upload + Digital Certificate Generator -->
+    <section id="cert-gen" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg">
+      <div class="lg:col-span-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-sm text-light-on-surface">رفع وسائط التوثيق وتوليد الشهادة</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-sm">رقم الطلب</span>
+            <input id="gen-id" type="text" value="AMN-2026-84920" class="rounded border-light-outline-variant bg-light-surface font-mono text-body-sm">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-sm">النسك</span>
+            <input id="gen-ritual" type="text" value="أضحية" class="rounded border-light-outline-variant bg-light-surface text-body-sm">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-sm">بلد التنفيذ</span>
+            <input id="gen-country" type="text" value="السودان" class="rounded border-light-outline-variant bg-light-surface text-body-sm">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-sm">اسم العميل</span>
+            <input id="gen-client" type="text" value="طارق المنصور" class="rounded border-light-outline-variant bg-light-surface text-body-sm">
+          </label>
+        </div>
+        <div class="p-gutter-md rounded border border-dashed border-light-outline-variant bg-light-surface text-center">
+          <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">cloud_upload</span>
+          <p class="font-body text-body-sm text-light-on-surface-variant mt-1">فيديو التوثيق بالاسم (MP4) + صورة مصغرة للتنفيذ (JPG)</p>
+        </div>
+        <button type="button" onclick="document.getElementById(&#39;cert-ok&#39;).hidden=false;" class="py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+          إصدار الشهادة برمز QR وإرسالها للعميل عبر واتساب
+        </button>
+        <p id="cert-ok" hidden class="p-2.5 rounded bg-success-container text-on-success-container font-label text-label-sm">
+          تم توليد الشهادة الرقمية وتفعيلها في بوابة التحقق وإرسال إشعار واتساب للعميل.
+        </p>
+      </div>
+
+      <!-- Live Generated Certificate Preview -->
+      <div class="lg:col-span-6 bg-light-surface-container-lowest border-2 border-light-primary rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-md">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+          <div>
+            <span class="font-label text-label-sm text-light-secondary uppercase">معاينة الشهادة الرقمية الصادرة</span>
+            <h3 class="font-headline text-headline-sm text-light-primary">شهادة إتمام نسك موثقة</h3>
+          </div>
+          <span class="material-symbols-outlined text-light-primary text-headline-lg" aria-hidden="true">qr_code_2</span>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-sm text-body-sm">
+          <div class="p-2.5 bg-light-surface rounded">
+            <span class="text-label-sm text-light-on-surface-variant block">رقم الشهادة</span>
+            <span id="prev-id" class="font-mono font-bold text-light-primary">AMN-2026-84920</span>
+          </div>
+          <div class="p-2.5 bg-light-surface rounded">
+            <span class="text-label-sm text-light-on-surface-variant block">النسك / البلد</span>
+            <span id="prev-ritual" class="font-bold">أضحية · السودان</span>
+          </div>
+          <div class="p-2.5 bg-light-surface rounded">
+            <span class="text-label-sm text-light-on-surface-variant block">الموكِّل</span>
+            <span id="prev-client" class="font-bold">طارق المنصور</span>
+          </div>
+          <div class="p-2.5 bg-light-surface rounded">
+            <span class="text-label-sm text-light-on-surface-variant block">الختم الرقمي</span>
+            <span class="font-bold text-light-primary">معتمد · Amana UK</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-md pt-2">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCX2JX6o-MiRnFzfHg9g_N3RAc1TnAvwqDA8vHMy1Vpv_OBmasGFKOwzDzAqV7oxKtXpi9OtQ09AkueDE-bKK5x7JrYnyXsEWe7IwFcVRZD-lahJDGfJpO1qdKINg4vNXaJQSYLiiBJsr1bSh5Wtq6jusu77kMCw9-4biUx3Ehk1QOlPF753J7gACfpvqqwT3IbjtPzSGqOCQbbsHwt-0vkgzwdYaGyj4w6WWu2VTONGL_JK3qrQCPNaPfFaiY" alt="صورة التنفيذ" class="w-24 h-16 object-cover rounded border border-light-outline-variant shrink-0" data-stitch-original-src="9a314f8bf1f43d41===../../images/verification_thumb.jpg">
+          <p class="font-body text-body-sm text-light-on-surface-variant">
+            قابلة للتحقق الفوري عبر رمز QR أو الرقم المرجعي في بوابة التحقق العامة.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer id="footer" class="bg-light-primary text-light-on-primary border-t border-light-outline-variant mt-auto">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-xl flex flex-wrap items-center justify-between gap-gutter-md">
+      <p class="font-body text-body-sm opacity-90">
+        Amana Delegation Services Ltd · UK Co. No. 14892034 · لوحة العمليات الداخلية
+      </p>
+      <a href="../certificate-verification/CertificateVerification.html" class="font-label text-label-sm text-light-secondary-container underline">فتح بوابة التحقق</a>
+    </div>
+  </footer>
+
+  <!-- Persistent WhatsApp Widget -->
+  <div class="fixed bottom-6 left-6 z-50">
+    <a href="https://wa.me/442079460912" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-sm px-gutter-md py-3 rounded-full bg-whatsapp-green text-on-whatsapp-green font-label text-label-lg shadow-lg">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+      <span>واتساب الدعم</span>
+    </a>
+  </div>
+
+  <script>
+    function selectOrder(id, ritual, country, client) {
+      document.getElementById('gen-id').value = id;
+      document.getElementById('gen-ritual').value = ritual;
+      document.getElementById('gen-country').value = country;
+      document.getElementById('gen-client').value = client;
+      document.getElementById('prev-id').textContent = id;
+      document.getElementById('prev-ritual').textContent = ritual + ' · ' + country;
+      document.getElementById('prev-client').textContent = client;
+    }
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.querySelectorAll('[data-lang-btn]').forEach(btn => {
+        const active = btn.getAttribute('data-lang-btn') === lang;
+        btn.className = active
+          ? 'px-1.5 sm:px-2 py-1 rounded-sm font-label text-label-sm bg-light-primary text-light-on-primary'
+          : 'px-1.5 sm:px-2 py-1 rounded-sm font-label text-label-sm text-light-on-surface-variant';
+      });
+    }
+  </script>
+
+
+</body></html>

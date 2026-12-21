@@ -1,0 +1,342 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partners Portal &amp; Sharia Governance — Amana (أمانة)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f243b4ed70c0befe===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-emerald': '#0D4F3C',
+        'warm-sand': '#F9F7F2',
+        'muted-gold': '#C5A059',
+        'charcoal': '#1E293B',
+        'whatsapp-green': '#128C7E',
+        'on-whatsapp-green': '#121212',
+        'success': '#0F503D',
+        'on-success': '#FFFFFF',
+        'success-container': '#C0FEE3',
+        'on-success-container': '#002117',
+        'warning': '#775A19',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEFD7',
+        'on-warning-container': '#261900',
+        'light-primary': '#0D4F3C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B2F0D5',
+        'light-on-primary-container': '#002117',
+        'light-secondary': '#775A19',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEFD7',
+        'light-on-secondary-container': '#261900',
+        'light-surface': '#F9F7F2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F1EC',
+        'light-surface-container': '#E4E2DD',
+        'light-on-surface': '#1E293B',
+        'light-on-surface-variant': '#474744',
+        'light-outline': '#777773',
+        'light-outline-variant': '#C8C6C2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif"', 'sans-serif'],
+        'headline': ['"Noto Serif"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Red+Hat+Mono:wght@500&amp;family=IBM+Plex+Sans+Arabic:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    html[dir="rtl"] body { font-family: 'IBM Plex Sans Arabic', 'Lato', sans-serif; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Shared Header -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg h-20 flex items-center justify-between gap-gutter-sm">
+      <a href="../amana-homepage/AmanaHomepage.html" class="flex items-center gap-gutter-sm shrink-0">
+        <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <path d="M12 2L14.9 6.1L19.8 5.2L18.9 10.1L23 13L18.9 15.9L19.8 20.8L14.9 19.9L12 24L9.1 19.9L4.2 20.8L5.1 15.9L1 13L5.1 10.1L4.2 5.2L9.1 6.1L12 2Z" stroke-linejoin="round"></path>
+            <circle cx="12" cy="13" r="3.5"></circle>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-light-primary leading-none">Amana | أمانة</span>
+          <span class="hidden sm:block font-body text-label-sm text-light-on-surface-variant">UK Registered Trust</span>
+        </div>
+      </a>
+
+      <nav aria-label="Main navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../amana-homepage/AmanaHomepage.html#about" class="font-label text-label-lg text-light-on-surface hover:text-light-primary">About Us</a>
+        <a href="../amana-homepage/AmanaHomepage.html#services" class="font-label text-label-lg text-light-on-surface hover:text-light-primary">Our Services</a>
+        <a href="#partners" class="font-label text-label-lg text-light-on-surface hover:text-light-primary">Partners</a>
+        <a href="PartnersGovernance.html" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1">Sharia Governance</a>
+        <a href="../certificate-verification/CertificateVerification.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary">Verify Deed</a>
+        <a href="#footer" class="font-label text-label-lg text-light-on-surface hover:text-light-primary">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm sm:gap-gutter-md shrink-0">
+        <div role="group" aria-label="Language switcher" class="inline-flex items-center rounded border border-light-outline-variant bg-light-surface p-0.5">
+          <button type="button" onclick="setLang(&#39;ar&#39;)" data-lang-btn="ar" class="px-2 py-1 rounded-sm font-label text-label-sm text-light-on-surface-variant">AR</button>
+          <button type="button" onclick="setLang(&#39;en&#39;)" data-lang-btn="en" class="px-2 py-1 rounded-sm font-label text-label-sm bg-light-primary text-light-on-primary">EN</button>
+          <button type="button" onclick="setLang(&#39;fr&#39;)" data-lang-btn="fr" class="px-2 py-1 rounded-sm font-label text-label-sm text-light-on-surface-variant">FR</button>
+        </div>
+        <a href="../customer-dashboard/CustomerDashboard.html" aria-label="My Account" class="inline-flex items-center justify-center gap-gutter-xs px-2.5 sm:px-gutter-md py-2 rounded bg-light-surface-container-lowest text-light-primary border border-light-primary font-label text-label-lg hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_circle</span>
+          <span class="hidden sm:inline">My Account</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg py-gutter-xl flex flex-col gap-section">
+    <!-- SECTION 1: Sharia Governance -->
+    <section class="flex flex-col gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-light-secondary uppercase">Jurisprudence &amp; Legal Framework</span>
+        <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Sharia Governance &amp; Salam Contract</h1>
+        <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose">
+          Every delegation on Amana is governed by a written Salam Contract (عقد السلم) and audited by our independent Sharia Supervisory Board.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Sharia Advisor Profile & Standards -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA38Og2svbpfYOkYv_qYneIfVkiQOXKuhaYjgnk5fpgq0umkljelEzMDkl0rDmJoJgbDcHyYdLbN3VKoLjoQ2FT9kBJszQPh22TLotzR-7XUiF5wU8DTvUQQGpBQ61WNfuTK13Y3LhVyF9uMFuNUYUAZ6uIM84WI04yCiyKHzHzKR_73asJSBvPFtewQFngdslUceTIvqx4-RWFjanKdyjkgRZqgTm-krnt16V440nUsPWlJ6xbh4atpId8ACUgsH33" alt="Sheikh Dr. Abdullah Al-Harthi" class="w-20 h-20 rounded-full object-cover border-2 border-muted-gold shrink-0" data-stitch-original-src="bdc26baf3712c5f2===../../images/sharia_advisor_portrait.jpg">
+              <div>
+                <span class="font-label text-label-sm text-light-secondary uppercase block">Chief Sharia Advisor</span>
+                <h2 class="font-headline text-headline-sm text-light-on-surface">Sheikh Dr. Abdullah Al-Harthi</h2>
+                <span class="font-body text-body-sm text-light-on-surface-variant">AAOIFI Certified Sharia Scholar · PhD Fiqh</span>
+              </div>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              Oversees contract wording, slaughter &amp; Umrah Badal verification protocols, and quarterly escrow audits for Amana Delegation Services Ltd.
+            </p>
+            <div class="p-gutter-md rounded bg-light-surface border border-light-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-sm text-light-on-surface">Jurisprudence Standard</span>
+              <span class="font-mono text-mono-sm text-light-primary">AAOIFI Standard No. 10 (Al-Salam)</span>
+            </div>
+          </article>
+
+          <!-- Three Options for Force Majeure -->
+          <article id="force-majeure" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+            <h2 class="font-headline text-headline-sm text-light-on-surface">Three Force Majeure Options (خيارات التعذر الثلاثة)</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">If unforeseen circumstances prevent execution within the contracted window, the delegator retains full authority over three Sharia-compliant remedies:</p>
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="p-gutter-md rounded bg-light-surface border border-light-outline-variant">
+                <span class="font-title text-title-md text-light-primary block">1. Full Capital Refund (استرداد رأس المال)</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">100% of the Salam principal returned to your original payment method within 5 business days.</span>
+              </div>
+              <div class="p-gutter-md rounded bg-light-surface border border-light-outline-variant">
+                <span class="font-title text-title-md text-light-primary block">2. Defer to Next Window (التأجيل لأقرب وقت)</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Reschedule execution to the earliest valid date under the same locked pricing.</span>
+              </div>
+              <div class="p-gutter-md rounded bg-light-surface border border-light-outline-variant">
+                <span class="font-title text-title-md text-light-primary block">3. Redirect to Equivalent Charity (التحويل لصدقة مكافئة)</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Reallocate funds with your explicit consent to an equivalent humanitarian relief project.</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Full Salam Contract Viewer -->
+        <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-md">
+            <div>
+              <span class="font-label text-label-sm text-light-secondary uppercase block">Official Legal &amp; Sharia Deed</span>
+              <h2 class="font-headline text-headline-md text-light-on-surface">Master Salam Contract (عقد السلم الموحد)</h2>
+            </div>
+            <button type="button" class="inline-flex items-center gap-1 px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-success">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">download</span>
+              <span>Download PDF</span>
+            </button>
+          </div>
+          <div class="bg-light-surface border border-light-outline-variant rounded p-gutter-lg max-h-96 overflow-y-auto flex flex-col gap-gutter-md font-body text-body-md text-light-on-surface-variant">
+            <p><strong class="text-light-on-surface">Article 1 — Parties &amp; Capacity:</strong> This Salam Contract is entered into between the Delegator (Al-Musallim) and Amana Delegation Services Ltd (Al-Musallam Ilayh), UK Company No. 14892034.</p>
+            <p><strong class="text-light-on-surface">Article 2 — Capital &amp; Specification (رأس المال والمسلم فيه):</strong> The Delegator pays the full agreed fee at contract execution. Amana specifies the exact ritual (Umrah Badal, Udhiyah livestock weight/age, or Sadaqah Jariyah deliverable), execution country, and delivery window.</p>
+            <p><strong class="text-light-on-surface">Article 3 — Video &amp; Documentary Proof:</strong> Amana binds itself to record timestamped video evidence displaying the Order ID and beneficiary name, and to issue a cryptographically verifiable Certificate upon completion.</p>
+            <p><strong class="text-light-on-surface">Article 4 — Inability to Execute (التعذر):</strong> In accordance with AAOIFI Standard No. 10, if delivery becomes impossible due to force majeure, the Delegator exercises one of the Three Force Majeure Options listed alongside this deed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Partners & Institutions Portal -->
+    <section id="partners" class="border-t border-light-outline-variant pt-section flex flex-col gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-light-secondary uppercase">Institutional Network</span>
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Partners &amp; Institutions Portal</h2>
+        <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose">
+          For Mosques, Islamic Centers, and Islamic Banks offering Amana&#39;s verified ritual delegation to their congregations.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Onboarding & Referral Link Generator -->
+        <div class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+          <h3 class="font-headline text-headline-sm text-light-on-surface">Institution Onboarding &amp; Link Generator</h3>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-light-on-surface">Organization Name</span>
+            <input id="partner-org" type="text" value="East London Mosque Trust" class="w-full px-gutter-md py-2.5 rounded bg-light-surface border border-light-outline-variant font-body text-body-md">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-light-on-surface">Institution Type</span>
+            <select class="w-full px-gutter-md py-2.5 rounded bg-light-surface border border-light-outline-variant font-body text-body-md">
+              <option>Mosque / Islamic Center</option>
+              <option>Islamic Bank / FinTech</option>
+              <option>Community Charity</option>
+            </select>
+          </label>
+          <button type="button" onclick="generatePartnerLink()" class="w-full py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-success">Generate Custom Partner Link</button>
+          <div class="p-gutter-md rounded bg-light-surface border border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+            <span id="partner-link" class="font-mono text-mono-sm text-light-primary truncate">https://amana.org.uk/p/east-london-mosque</span>
+            <span class="material-symbols-outlined text-light-primary text-title-md shrink-0" aria-hidden="true">content_copy</span>
+          </div>
+        </div>
+
+        <!-- Commission Dashboard Table -->
+        <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h3 class="font-headline text-headline-sm text-light-on-surface">Partner Commission Dashboard</h3>
+            <span class="font-mono text-mono-md text-light-primary tabular-nums">Q4 Payout: £2,840.00</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-light-outline-variant text-light-on-surface-variant font-label text-label-sm uppercase">
+                  <th class="py-3 pr-4">Campaign / Channel</th>
+                  <th class="py-3 pr-4">Delegations</th>
+                  <th class="py-3 pr-4">Volume</th>
+                  <th class="py-3 pr-4">Commission (5%)</th>
+                  <th class="py-3">Status</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant font-body text-body-md">
+                <tr>
+                  <td class="py-3.5 pr-4 font-bold">Friday Khutbah QR</td>
+                  <td class="py-3.5 pr-4 tabular-nums">142</td>
+                  <td class="py-3.5 pr-4 tabular-nums">£24,800</td>
+                  <td class="py-3.5 pr-4 font-mono text-light-primary tabular-nums">£1,240.00</td>
+                  <td class="py-3.5"><span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Settled</span></td>
+                </tr>
+                <tr>
+                  <td class="py-3.5 pr-4 font-bold">Ramadan Portal Banner</td>
+                  <td class="py-3.5 pr-4 tabular-nums">185</td>
+                  <td class="py-3.5 pr-4 tabular-nums">£32,000</td>
+                  <td class="py-3.5 pr-4 font-mono text-light-primary tabular-nums">£1,600.00</td>
+                  <td class="py-3.5"><span class="px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Scheduled</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer id="footer" class="bg-light-primary text-light-on-primary border-t border-light-outline-variant mt-auto pb-24">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-xl flex flex-wrap items-center justify-between gap-gutter-md">
+      <p class="font-body text-body-sm opacity-90">
+        Amana Delegation Services Ltd · UK Co. No. 14892034 · 71-75 Shelton Street, London, WC2H 9JQ · Sharia Advisor: Sheikh Dr. Abdullah Al-Harthi
+      </p>
+      <a href="PartnersGovernance.html" class="font-label text-label-sm text-light-secondary-container underline">Read the Salam Contract</a>
+    </div>
+  </footer>
+
+  <!-- Persistent WhatsApp Widget -->
+  <div class="fixed bottom-6 right-6 z-50">
+    <a href="https://wa.me/442079460912" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-sm px-gutter-md py-3 rounded-full bg-whatsapp-green text-on-whatsapp-green font-label text-label-lg shadow-lg">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+      <span>WhatsApp Support</span>
+    </a>
+  </div>
+
+  <script>
+    function generatePartnerLink() {
+      const org = document.getElementById('partner-org').value.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-');
+      document.getElementById('partner-link').textContent = 'https://amana.org.uk/p/' + (org || 'partner');
+    }
+
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.querySelectorAll('[data-lang-btn]').forEach(btn => {
+        const active = btn.getAttribute('data-lang-btn') === lang;
+        btn.className = active
+          ? 'px-2.5 py-1 rounded-sm font-label text-label-sm bg-light-primary text-light-on-primary'
+          : 'px-2.5 py-1 rounded-sm font-label text-label-sm text-light-on-surface-variant';
+      });
+    }
+  </script>
+
+
+</body></html>

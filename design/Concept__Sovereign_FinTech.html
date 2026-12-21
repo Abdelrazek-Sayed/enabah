@@ -1,0 +1,352 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أمانة — منصة التوكيل الشرعي والمالي (Concept: Sovereign FinTech)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'obsidian': '#061A14',
+            'obsidian-card': '#0B281F',
+            'obsidian-border': '#184235',
+            'mint-accent': '#5EEAD4',
+            'emerald-brand': '#0D4F3C',
+            'ivory': '#F9F7F2',
+            'ivory-soft': '#D6D3CB',
+            'gold-seal': '#E2BE74',
+            'charcoal': '#1E293B',
+            'whatsapp': '#0D6E63',
+          },
+          fontFamily: {
+            'arabic': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+            'mono': ['"Red Hat Mono"', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-obsidian text-ivory font-arabic min-h-screen flex flex-col pb-24">
+
+  <!-- Modern FinTech Header -->
+  <header class="sticky top-0 z-40 bg-obsidian/95 border-b border-obsidian-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-3 shrink-0">
+        <div class="w-10 h-10 rounded-xl bg-mint-accent text-obsidian flex items-center justify-center font-bold">
+          <span class="material-symbols-outlined text-xl" aria-hidden="true">shield_with_heart</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="text-lg font-bold text-ivory leading-none" data-i18n="brand">أمانة | Amana</span>
+          <span class="hidden sm:block text-xs text-ivory-soft">UK FinTech Trust · #14892034</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-ivory-soft">
+        <a href="#calculator" class="text-mint-accent" data-i18n="navCalc">حاسبة السَلَم</a>
+        <a href="#bento" class="hover:text-ivory" data-i18n="navServices">المناسك والمشاريع</a>
+        <a href="#ledger" class="hover:text-ivory" data-i18n="navLedger">سجل التوثيق الحي</a>
+        <a href="#governance" class="hover:text-ivory" data-i18n="navGov">الحوكمة الشرعية</a>
+      </nav>
+
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0 min-w-0">
+        <div class="inline-flex rounded-lg border border-obsidian-border bg-obsidian-card p-0.5 min-w-0">
+          <button type="button" onclick="setLang(&#39;ar&#39;)" data-lang="ar" class="px-2 sm:px-2.5 py-1 rounded text-xs font-bold bg-mint-accent text-obsidian">AR</button>
+          <button type="button" onclick="setLang(&#39;en&#39;)" data-lang="en" class="px-2 sm:px-2.5 py-1 rounded text-xs font-bold text-ivory-soft">EN</button>
+          <button type="button" onclick="setLang(&#39;fr&#39;)" data-lang="fr" class="px-2 sm:px-2.5 py-1 rounded text-xs font-bold text-ivory-soft">FR</button>
+        </div>
+        <a href="../customer-dashboard/CustomerDashboard.html" class="inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-lg bg-ivory text-obsidian text-sm font-bold hover:bg-mint-accent transition-colors">
+          <span class="material-symbols-outlined text-base" aria-hidden="true">account_balance_wallet</span>
+          <span class="hidden sm:inline" data-i18n="navAccount">محفظة العائلة</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero: Split FinTech Command Center + Live Salam Estimator -->
+    <section id="calculator" class="max-w-7xl mx-auto px-4 sm:px-8 py-14 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-6 flex flex-col gap-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-obsidian-card border border-obsidian-border text-mint-accent text-xs font-bold w-fit">
+          <span class="w-2 h-2 rounded-full bg-mint-accent"></span>
+          <span data-i18n="heroBadge">بنية مالية شرعية · عقد السلم الموثق (AAOIFI #10)</span>
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-bold leading-tight text-ivory text-balance" data-i18n="heroTitle">
+          توكيل المناسك بمعايير البنوك الرقمية والشفافية المطلقة
+        </h1>
+
+        <p class="text-base sm:text-lg text-ivory-soft leading-relaxed max-w-prose" data-i18n="heroSub">
+          لا تبرعات غامضة بعد اليوم. كل توكيل لعمرة البدل أو الأضحية أو الآبار يصدر له صك سَلَم فوري، وحساب ضمان بريطاني، وتوثيق فيديو يحمل اسمك ورقم طلبك.
+        </p>
+
+        <!-- Key Metrics Strip -->
+        <div class="grid grid-cols-3 gap-4 pt-2 border-t border-obsidian-border">
+          <div>
+            <span class="text-2xl font-bold text-mint-accent font-mono tabular-nums block">100%</span>
+            <span class="text-xs text-ivory-soft" data-i18n="m1">توثيق فيديو بالاسم</span>
+          </div>
+          <div>
+            <span class="text-2xl font-bold text-gold-seal font-mono tabular-nums block">14</span>
+            <span class="text-xs text-ivory-soft" data-i18n="m2">دولة تنفيذ معتمدة</span>
+          </div>
+          <div>
+            <span class="text-2xl font-bold text-ivory font-mono tabular-nums block">£0</span>
+            <span class="text-xs text-ivory-soft" data-i18n="m3">رسوم إدارية مخفية</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Live Salam Contract Estimator Card (FinTech Widget) -->
+      <div class="lg:col-span-6 bg-ivory text-charcoal rounded-2xl p-6 sm:p-8 border border-obsidian-border shadow-2xl flex flex-col gap-5">
+        <div class="flex items-center justify-between border-b border-charcoal/10 pb-4">
+          <div>
+            <span class="text-xs font-bold text-emerald-brand uppercase block" data-i18n="calcEyebrow">محاكي عقد السلم الفوري</span>
+            <h2 class="text-xl font-bold text-charcoal" data-i18n="calcTitle">احسب وابدأ التوكيل خلال 60 ثانية</h2>
+          </div>
+          <span class="px-2.5 py-1 rounded bg-emerald-brand/10 text-emerald-brand font-mono text-xs font-bold">UK ESCROW</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <label class="flex flex-col gap-1.5">
+            <span class="text-xs font-bold text-charcoal/80" data-i18n="lblService">نوع النسك / الصدقة</span>
+            <select id="fintech-service" onchange="calcFintech()" class="rounded-lg border border-charcoal/20 bg-white px-3 py-2.5 text-sm font-semibold focus:border-emerald-brand focus:ring-emerald-brand">
+              <option value="280" data-name="عمرة البدل (مكة المكرمة)">عمرة البدل — مكة المكرمة (£280)</option>
+              <option value="95" data-name="أضحية / عقيقة (خروف كامل)">أضحية / عقيقة — خروف كامل (£95)</option>
+              <option value="450" data-name="بئر مياه مجتمعي (Sadaqah Jariyah)">بئر مياه مجتمعي (£450)</option>
+              <option value="120" data-name="أطراف صناعية — إغاثة غزة">أطراف صناعية — غزة (£120)</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="text-xs font-bold text-charcoal/80" data-i18n="lblCountry">دولة التنفيذ</span>
+            <select id="fintech-country" onchange="calcFintech()" class="rounded-lg border border-charcoal/20 bg-white px-3 py-2.5 text-sm font-semibold focus:border-emerald-brand focus:ring-emerald-brand">
+              <option value="0">المملكة العربية السعودية / تنزانيا</option>
+              <option value="25">فلسطين / الأردن (+£25)</option>
+            </select>
+          </label>
+        </div>
+
+        <!-- Transparent Cost Breakdown -->
+        <div class="bg-white rounded-xl p-4 border border-charcoal/10 flex flex-col gap-2 text-sm">
+          <div class="flex justify-between">
+            <span class="text-charcoal/70" data-i18n="bd1">رأس مال السَلَم (التنفيذ الميداني)</span>
+            <span id="bd-exec" class="font-mono font-bold tabular-nums">£252.00</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-charcoal/70" data-i18n="bd2">التوثيق المرئي وإصدار الصك الرقمي</span>
+            <span id="bd-verify" class="font-mono font-bold tabular-nums">£28.00</span>
+          </div>
+          <div class="flex justify-between pt-2 border-t border-charcoal/10 text-base font-bold text-emerald-brand">
+            <span data-i18n="bdTotal">الإجمالي المضمون بالعقد</span>
+            <span id="bd-total" class="font-mono text-xl tabular-nums">£280.00</span>
+          </div>
+        </div>
+
+        <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="w-full py-3.5 rounded-xl bg-emerald-brand text-ivory font-bold text-center flex items-center justify-center gap-2 hover:opacity-95 transition-opacity">
+          <span data-i18n="calcCta">إصدار صك السلم والمتابعة للدفع</span>
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_back</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Bento Grid Services (Modern Asymmetric Layout) -->
+    <section id="bento" class="max-w-7xl mx-auto px-4 sm:px-8 py-12 flex flex-col gap-8">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold text-mint-accent uppercase tracking-wider" data-i18n="bentoEyebrow">الخدمات الموكّلة</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-ivory" data-i18n="bentoTitle">بوابة المناسك والصدقات الموثقة</h2>
+        </div>
+        <a href="../certificate-verification/CertificateVerification.html" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-obsidian-border bg-obsidian-card text-mint-accent text-sm font-bold hover:border-mint-accent">
+          <span class="material-symbols-outlined text-base" aria-hidden="true">qr_code_scanner</span>
+          <span data-i18n="bentoVerify">التحقق من صك موجود</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-5">
+        <!-- Large Featured Bento Card: Umrah Badal -->
+        <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="md:col-span-7 bg-obsidian-card border border-obsidian-border rounded-2xl overflow-hidden grid grid-cols-1 sm:grid-cols-2 hover:border-mint-accent transition-colors">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD8HQJUDa7hG6FfD2IimthhFf-tEuw0HRUlGvCqgt8NZWvTSpDivXsZaxQIemjjn3kqMbW_XoQAb3VB8241fwdCtX1R5SdemQc5sfaTMavwdgJV5bF9PjU1SL9l5diQ83iDYybct2Ir46JZVpBIdkkcptZIurA9n9CDU-2jnrt_jRL2miXhfCrgfm84w9Vp2tLGuiUgr4XBmkHSKuIxRIZ6yAx7fAUCup3I1xR2qhjodEvMR90vJpTS" alt="Umrah Badal" class="w-full h-56 sm:h-full object-cover" data-stitch-original-src="7e4f4037d9f9841a===../../images/service_umrah.jpg">
+          <div class="p-6 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <span class="px-2.5 py-1 rounded bg-mint-accent/15 text-mint-accent text-xs font-bold w-fit">مكة المكرمة</span>
+              <h3 class="text-xl font-bold text-ivory">عمرة البدل الموثقة</h3>
+              <p class="text-sm text-ivory-soft">يؤديها طلبة علم مجازون في الحرم المكي مع توثيق صوتي ومرئي عند الطواف والسعي.</p>
+            </div>
+            <div class="flex items-center justify-between pt-3 border-t border-obsidian-border">
+              <span class="font-mono text-lg font-bold text-gold-seal tabular-nums">£280</span>
+              <span class="text-xs font-bold text-mint-accent">توكيل فوري ←</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Medium Bento Card: Gaza Prosthetics -->
+        <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="md:col-span-5 bg-obsidian-card border border-obsidian-border rounded-2xl overflow-hidden flex flex-col justify-between hover:border-mint-accent transition-colors">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDj9UDtdpb_-TFkQ2e2TvscgafBzrfmUDwGcFuQnrCLUqwSoWPBlZZTipdC-sm-BgDAcCP2hxrCXBkNt8fLVK7_LcQZ6IRwYwTraFIS7VagcZJcMTDJqKKj3Jm3fhCv5GDF2Hlb2IOYu4ppg1So8jHo9Kk3JUfUO8F0KUI4KJfjFzQqHHG8d50O_dQXJvfrCTKsyY1f3RS4LuSD1m_4i-3zkN6TksAEvFZkyZ5ubdBohuOMXWGptYD9VnU" alt="Gaza Prosthetics" class="w-full h-40 object-cover" data-stitch-original-src="902463708d0ab7e0===../../images/service_gaza_aid.jpg">
+          <div class="p-6 flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-1 rounded bg-gold-seal/20 text-gold-seal text-xs font-bold">إغاثة طبية عاجلة</span>
+              <span class="font-mono text-base font-bold text-ivory tabular-nums">£120</span>
+            </div>
+            <h3 class="text-lg font-bold text-ivory">أطراف صناعية وتأهيل — غزة</h3>
+            <p class="text-sm text-ivory-soft">تمويل مباشر لعيادات التأهيل مع شهادة تسليم طبية موثقة.</p>
+          </div>
+        </a>
+
+        <!-- Bottom Row Bento: Udhiyah, Water Wells, Quran -->
+        <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="md:col-span-4 bg-obsidian-card border border-obsidian-border rounded-2xl p-6 flex flex-col justify-between gap-4 hover:border-mint-accent transition-colors">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-mint-accent text-2xl" aria-hidden="true">pets</span>
+            <span class="font-mono text-base font-bold text-gold-seal tabular-nums">من £95</span>
+          </div>
+          <div>
+            <h3 class="text-lg font-bold text-ivory mb-1">الأضحية والعقيقة والنذر</h3>
+            <p class="text-sm text-ivory-soft">اختر الدولة ونوع الذبيحة مع فيديو الذبح باسم الموكِّل.</p>
+          </div>
+        </a>
+
+        <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="md:col-span-4 bg-obsidian-card border border-obsidian-border rounded-2xl p-6 flex flex-col justify-between gap-4 hover:border-mint-accent transition-colors">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-mint-accent text-2xl" aria-hidden="true">water_drop</span>
+            <span class="font-mono text-base font-bold text-gold-seal tabular-nums">من £450</span>
+          </div>
+          <div>
+            <h3 class="text-lg font-bold text-ivory mb-1">آبار المياه الشمسية</h3>
+            <p class="text-sm text-ivory-soft">لوحة باسم المتبرع وإحداثيات GPS وتوثيق تشغيل البئر.</p>
+          </div>
+        </a>
+
+        <a href="../service-detail-checkout/ServiceDetailCheckout.html" class="md:col-span-4 bg-obsidian-card border border-obsidian-border rounded-2xl p-6 flex flex-col justify-between gap-4 hover:border-mint-accent transition-colors">
+          <div class="flex items-center justify-between">
+            <span class="material-symbols-outlined text-mint-accent text-2xl" aria-hidden="true">menu_book</span>
+            <span class="font-mono text-base font-bold text-gold-seal tabular-nums">من £25</span>
+          </div>
+          <div>
+            <h3 class="text-lg font-bold text-ivory mb-1">توزيع المصاحف والفدية</h3>
+            <p class="text-sm text-ivory-soft">طباعة المدينة المنورة وتوزيع فوري على حلقات التحفيظ.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Live Cryptographic Verification Ledger -->
+    <section id="ledger" class="max-w-7xl mx-auto px-4 sm:px-8 py-12">
+      <div class="bg-obsidian-card border border-obsidian-border rounded-2xl p-6 sm:p-8 flex flex-col gap-5">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <h2 class="text-xl font-bold text-ivory">سجل الصكوك المنفذة لحظياً</h2>
+            <p class="text-sm text-ivory-soft">آخر العمليات الموثقة والمختومة رقمياً (تُحجب الأسماء احتراماً للخصوصية)</p>
+          </div>
+          <a href="../certificate-verification/CertificateVerification.html" class="text-sm font-bold text-mint-accent underline">بوابة التحقق الكاملة</a>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-right border-collapse text-sm">
+            <thead>
+              <tr class="border-b border-obsidian-border text-ivory-soft text-xs">
+                <th class="py-3 pl-4">رقم الصك</th>
+                <th class="py-3 pl-4">النسك</th>
+                <th class="py-3 pl-4">بلد التنفيذ</th>
+                <th class="py-3 pl-4">التوقيت (UTC)</th>
+                <th class="py-3">الحالة</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-obsidian-border">
+              <tr>
+                <td class="py-3 pl-4 font-mono text-mint-accent">AMN-2026-UK-84920</td>
+                <td class="py-3 pl-4 font-semibold">بئر مياه مجتمعي</td>
+                <td class="py-3 pl-4">تنزانيا</td>
+                <td class="py-3 pl-4 font-mono text-ivory-soft tabular-nums">19 Dec 2026 · 14:13</td>
+                <td class="py-3"><span class="px-2.5 py-0.5 rounded-full bg-mint-accent/15 text-mint-accent text-xs font-bold">موثق بالختم</span></td>
+              </tr>
+              <tr>
+                <td class="py-3 pl-4 font-mono text-mint-accent">AMN-2026-UK-84918</td>
+                <td class="py-3 pl-4 font-semibold">عمرة البدل</td>
+                <td class="py-3 pl-4">مكة المكرمة</td>
+                <td class="py-3 pl-4 font-mono text-ivory-soft tabular-nums">19 Dec 2026 · 11:05</td>
+                <td class="py-3"><span class="px-2.5 py-0.5 rounded-full bg-gold-seal/20 text-gold-seal text-xs font-bold">تم رفع الفيديو</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="governance" class="border-t border-obsidian-border bg-obsidian py-10 pb-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 flex flex-wrap items-center justify-between gap-4 text-xs text-ivory-soft">
+      <p>Amana Delegation Services Ltd · UK Co. No. 14892034 · المستشار الشرعي: د. عبدالله الحارثي (AAOIFI)</p>
+      <a href="../partners-governance/PartnersGovernance.html" class="text-mint-accent font-bold underline">قراءة عقد السلم وخيارات التعذر الثلاثة</a>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Widget -->
+  <div class="fixed bottom-6 left-6 z-50">
+    <a href="https://wa.me/442079460912" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-3 rounded-full bg-whatsapp text-white font-bold text-sm shadow-xl">
+      <span class="material-symbols-outlined text-lg" aria-hidden="true">chat</span>
+      <span>دعم واتساب المباشر</span>
+    </a>
+  </div>
+
+  <script>
+    function calcFintech() {
+      const base = parseInt(document.getElementById('fintech-service').value, 10) || 280;
+      const extra = parseInt(document.getElementById('fintech-country').value, 10) || 0;
+      const total = base + extra;
+      document.getElementById('bd-exec').textContent = '£' + (total * 0.9).toFixed(2);
+      document.getElementById('bd-verify').textContent = '£' + (total * 0.1).toFixed(2);
+      document.getElementById('bd-total').textContent = '£' + total.toFixed(2);
+    }
+
+    const i18n = {
+      ar: {
+        brand: 'أمانة | Amana',
+        navCalc: 'حاسبة السَلَم', navServices: 'المناسك والمشاريع', navLedger: 'سجل التوثيق الحي', navGov: 'الحوكمة الشرعية', navAccount: 'محفظة العائلة',
+        heroBadge: 'بنية مالية شرعية · عقد السلم الموثق (AAOIFI #10)',
+        heroTitle: 'توكيل المناسك بمعايير البنوك الرقمية والشفافية المطلقة',
+        heroSub: 'لا تبرعات غامضة بعد اليوم. كل توكيل لعمرة البدل أو الأضحية أو الآبار يصدر له صك سَلَم فوري، وحساب ضمان بريطاني، وتوثيق فيديو يحمل اسمك ورقم طلبك.',
+        calcEyebrow: 'محاكي عقد السلم الفوري', calcTitle: 'احسب وابدأ التوكيل خلال 60 ثانية', calcCta: 'إصدار صك السلم والمتابعة للدفع'
+      },
+      en: {
+        brand: 'Amana | أمانة',
+        navCalc: 'Salam Estimator', navServices: 'Rituals & Projects', navLedger: 'Live Ledger', navGov: 'Sharia Governance', navAccount: 'Family Vault',
+        heroBadge: 'Islamic FinTech Infrastructure · AAOIFI Salam Standard #10',
+        heroTitle: 'Ritual Delegation Built Like a Modern Private Bank',
+        heroSub: 'Zero guesswork. Every Umrah Badal, Udhiyah, or Water Well issues an instant Salam Deed, UK-escrowed capital, and timestamped video proof.',
+        calcEyebrow: 'Live Salam Contract Estimator', calcTitle: 'Configure & Delegate in 60 Seconds', calcCta: 'Issue Salam Deed & Proceed'
+      },
+      fr: {
+        brand: 'Amana | أمانة',
+        navCalc: 'Simulateur Salam', navServices: 'Rites & Projets', navLedger: 'Registre en Direct', navGov: 'Gouvernance Charia', navAccount: 'Coffre Familial',
+        heroBadge: 'Infrastructure FinTech Islamique · Norme Salam #10',
+        heroTitle: 'La Délégation de Rites avec la Rigueur d’une Banque Privée',
+        heroSub: 'Zéro opacité. Chaque Omra Badal, Oudhia ou Puits génère un Acte Salam immédiat et une preuve vidéo horodatée.',
+        calcEyebrow: 'Simulateur de Contrat Salam', calcTitle: 'Estimer et Déléguer en 60 Secondes', calcCta: 'Émettre l’Acte Salam'
+      }
+    };
+
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      document.querySelectorAll('[data-lang]').forEach(b => {
+        const active = b.getAttribute('data-lang') === lang;
+        b.className = active
+          ? 'px-2.5 py-1 rounded text-xs font-bold bg-mint-accent text-obsidian'
+          : 'px-2.5 py-1 rounded text-xs font-bold text-ivory-soft';
+      });
+      const d = i18n[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        if (d[k]) el.textContent = d[k];
+      });
+    }
+  </script>
+
+
+</body></html>
