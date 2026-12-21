@@ -330,7 +330,7 @@ export function HomePage({ lang, onNavigate, onSelectService }: HomePageProps) {
                   onClick={() => onNavigate('verify')}
                   className="font-mono text-xs font-semibold text-light-primary hover:underline tabular-nums"
                 >
-                  AMN-2026-UK-41902
+                  ENB-2026-UK-41902
                 </button>
               </footer>
             </blockquote>
@@ -347,10 +347,10 @@ export function HomePage({ lang, onNavigate, onSelectService }: HomePageProps) {
               </span>
               <h3 className="font-headline text-2xl font-bold text-balance">
                 {isAr
-                  ? 'شارك أمانة مع عائلتك ومجتمعك'
+                  ? 'شارك إنابة مع عائلتك ومجتمعك'
                   : isFr
-                    ? 'Partagez Amana avec votre communauté'
-                    : 'Share Amana with Your Community'}
+                    ? 'Partagez Enabah avec votre communauté'
+                    : 'Share Enabah with Your Community'}
               </h3>
               <p className="text-sm text-light-on-primary/90 leading-relaxed">
                 {isAr

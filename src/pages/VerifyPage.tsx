@@ -16,8 +16,8 @@ function maskName(fullName: string): string {
 }
 
 export function VerifyPage({ lang, certificates, initialId }: VerifyPageProps) {
-  const [query, setQuery] = useState(initialId || certificates[0]?.id || 'AMN-2026-UK-84920');
-  const [searchedId, setSearchedId] = useState(initialId || certificates[0]?.id || 'AMN-2026-UK-84920');
+  const [query, setQuery] = useState(initialId || certificates[0]?.id || 'ENB-2026-UK-84920');
+  const [searchedId, setSearchedId] = useState(initialId || certificates[0]?.id || 'ENB-2026-UK-84920');
   const [privacyOverride, setPrivacyOverride] = useState(false);
 
   const isAr = lang === 'ar';
@@ -68,10 +68,10 @@ export function VerifyPage({ lang, certificates, initialId }: VerifyPageProps) {
 
         <p className="text-sm sm:text-base text-light-on-surface-variant max-w-2xl">
           {isAr
-            ? 'أدخل رقم الشهادة أو امسح رمز QR من أي صك رقمي لأمانة للتحقق من التنفيذ والتاريخ والاعتماد الشرعي.'
+            ? 'أدخل رقم الشهادة أو امسح رمز QR من أي صك رقمي لإنابة للتحقق من التنفيذ والتاريخ والاعتماد الشرعي.'
             : isFr
-              ? 'Saisissez un identifiant de certificat ou scannez un code QR Amana pour vérifier l’exécution authentique et l’approbation Charia.'
-              : 'Enter a Certificate ID or scan a QR code from any Amana digital deed to verify authentic ritual execution, timestamp, and Sharia sign-off.'}
+              ? 'Saisissez un identifiant de certificat ou scannez un code QR Enabah pour vérifier l’exécution authentique et l’approbation Charia.'
+              : 'Enter a Certificate ID or scan a QR code from any Enabah digital deed to verify authentic ritual execution, timestamp, and Sharia sign-off.'}
         </p>
 
         <form onSubmit={handleSubmit} className="w-full max-w-2xl flex flex-col sm:flex-row gap-2.5 mt-2">
@@ -84,7 +84,7 @@ export function VerifyPage({ lang, certificates, initialId }: VerifyPageProps) {
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Enter Certificate ID (e.g. AMN-2026-UK-84920)"
+              placeholder="Enter Certificate ID (e.g. ENB-2026-UK-84920)"
               aria-label="Certificate ID"
               className="w-full ps-11 pe-4 py-3 rounded bg-light-surface-container-lowest border border-light-outline-variant font-mono text-sm text-light-on-surface focus:border-light-primary"
             />
@@ -127,7 +127,7 @@ export function VerifyPage({ lang, certificates, initialId }: VerifyPageProps) {
               </div>
               <div>
                 <span className="text-xs font-bold text-light-secondary block">
-                  {isAr ? 'سجل أمانة موثق' : isFr ? 'Enregistrement authentique' : 'Authentic Amana Record'}
+                  {isAr ? 'سجل إنابة موثق' : isFr ? 'Enregistrement authentique' : 'Authentic Enabah Record'}
                 </span>
                 <h2 className="font-headline text-2xl font-bold text-light-on-surface">
                   {isAr
@@ -211,7 +211,7 @@ export function VerifyPage({ lang, certificates, initialId }: VerifyPageProps) {
                 <div className="flex flex-col gap-0.5">
                   <span className="inline-flex items-center gap-1.5 font-headline text-base font-bold text-light-on-surface">
                     <Award className="w-4 h-4 text-light-secondary" aria-hidden="true" />
-                    {isAr ? 'ختم أمانة الرقمي الرسمي' : 'Official Amana Digital Seal'}
+                    {isAr ? 'ختم إنابة الرقمي الرسمي' : 'Official Enabah Digital Seal'}
                   </span>
                   <span className="text-xs text-light-on-surface-variant">
                     {isAr ? 'اعتماد' : 'Countersigned by'} {found.signedBy}

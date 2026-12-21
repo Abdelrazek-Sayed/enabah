@@ -22,7 +22,7 @@ export function ReferralPage({
   const [copied, setCopied] = useState(false);
   const isAr = lang === 'ar';
   const isFr = lang === 'fr';
-  const refLink = 'https://amana.org.uk/ref/TARIQ-849';
+  const refLink = 'https://enabah.org.uk/ref/TARIQ-849';
 
   const handleCopy = () => {
     navigator.clipboard?.writeText(refLink).catch(() => {});
@@ -86,7 +86,7 @@ export function ReferralPage({
               <span>{isAr ? 'مشاركة عبر واتساب' : 'Share on WhatsApp'}</span>
             </a>
             <a
-              href={`mailto:?subject=Amana%20Delegation&body=${encodeURIComponent(refLink)}`}
+              href={`mailto:?subject=Enabah%20Delegation&body=${encodeURIComponent(refLink)}`}
               className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded border border-light-outline-variant text-xs font-bold text-light-on-surface hover:border-light-primary"
             >
               <Mail className="w-3.5 h-3.5" aria-hidden="true" />

@@ -77,7 +77,7 @@ export function CheckoutPage({
 
   const subtotal = selectedOption.price + selectedCountry.surcharge;
   const discount =
-    voucherApplied && voucherInput.trim().toUpperCase() === 'AMANA25-REF'
+    voucherApplied && voucherInput.trim().toUpperCase() === 'ENABAH25-REF'
       ? Math.min(25, Math.max(0, subtotal - 5))
       : 0;
   const total = subtotal - discount;
@@ -87,7 +87,7 @@ export function CheckoutPage({
     const randomNum = Math.floor(10000 + Math.random() * 89999);
     const now = new Date();
     const order: OrderRecord = {
-      id: `AMN-2026-UK-${randomNum}`,
+      id: `ENB-2026-UK-${randomNum}`,
       serviceId: service.id,
       serviceTitle: service.title,
       optionLabel: selectedOption.label,
@@ -527,7 +527,7 @@ export function CheckoutPage({
                     >
                       عقد السلم (Salam Contract)
                     </button>{' '}
-                    وأوكل شركة Amana Delegation Services Ltd بتنفيذ هذا النسك، وأقر بخيارات التعذر الثلاثة.
+                    وأوكل شركة Enabah Delegation Services Ltd بتنفيذ هذا النسك، وأقر بخيارات التعذر الثلاثة.
                   </>
                 ) : (
                   <>
@@ -539,7 +539,7 @@ export function CheckoutPage({
                     >
                       Salam Contract (عقد السلم)
                     </button>{' '}
-                    terms, authorizing Amana Delegation Services Ltd to execute this ritual on my behalf and acknowledging the Three Force Majeure Options.
+                    terms, authorizing Enabah Delegation Services Ltd to execute this ritual on my behalf and acknowledging the Three Force Majeure Options.
                   </>
                 )}
               </span>
@@ -617,14 +617,14 @@ export function CheckoutPage({
 
             <div className="pt-3 border-t border-light-outline-variant flex flex-col gap-2">
               <span className="text-xs font-bold text-light-on-surface-variant">
-                {isAr ? 'كود خصم الإحالة (مثال: AMANA25-REF)' : 'Referral Voucher (try AMANA25-REF)'}
+                {isAr ? 'كود خصم الإحالة (مثال: ENABAH25-REF)' : 'Referral Voucher (try ENABAH25-REF)'}
               </span>
               <div className="flex gap-2">
                 <input
                   type="text"
                   value={voucherInput}
                   onChange={(e) => setVoucherInput(e.target.value)}
-                  placeholder="AMANA25-REF"
+                  placeholder="ENABAH25-REF"
                   className="flex-1 min-w-0 px-3 py-2 rounded bg-light-surface border border-light-outline-variant font-mono text-xs"
                 />
                 <button
@@ -719,8 +719,8 @@ export function CheckoutPage({
 
           <p className="text-sm sm:text-base text-light-on-surface-variant leading-relaxed">
             {isAr
-              ? 'تم توقيع عقد السلم إلكترونياً من شركة Amana Delegation Services Ltd (UK #14892034) وأُضيف طلبك إلى لوحة حسابك ولوحة العمليات الميدانية.'
-              : 'Your Salam Contract has been countersigned by Amana Delegation Services Ltd (UK #14892034). Your order is now saved to your Customer Dashboard and queued in Admin Operations for video verification.'}
+              ? 'تم توقيع عقد السلم إلكترونياً من شركة Enabah Delegation Services Ltd (UK #14892034) وأُضيف طلبك إلى لوحة حسابك ولوحة العمليات الميدانية.'
+              : 'Your Salam Contract has been countersigned by Enabah Delegation Services Ltd (UK #14892034). Your order is now saved to your Customer Dashboard and queued in Admin Operations for video verification.'}
           </p>
 
           <div className="flex flex-wrap items-center gap-3">

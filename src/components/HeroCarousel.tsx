@@ -55,7 +55,7 @@ const SLIDE_DURATION_MS = 7000;
 const SLIDES: HeroSlide[] = [
   {
     id: 'overview',
-    label: { en: 'Amana', ar: 'أمانة', fr: 'Amana' },
+    label: { en: 'Enabah', ar: 'إنابة', fr: 'Enabah' },
     eyebrow: {
       en: 'Legally Binding Salam Contract (عقد السلم)',
       ar: 'عقد سلم شرعي وقانوني موثق',
@@ -67,9 +67,9 @@ const SLIDES: HeroSlide[] = [
       fr: 'Déléguez vos Rites Sacrés et Dons avec une Certitude Institutionnelle',
     },
     body: {
-      en: 'Amana connects Muslims worldwide to vetted scholars and humanitarian teams—backed by UK corporate governance, Sharia supervision, and timestamped video verification.',
-      ar: 'تربط أمانة المسلمين حول العالم بعلماء موثوقين وفرق إنسانية معتمدة—بدعم من الحوكمة البريطانية والإشراف الشرعي والتوثيق المرئي.',
-      fr: 'Amana relie les musulmans du monde entier à des savants et équipes humanitaires agréés—avec gouvernance britannique et preuve vidéo horodatée.',
+      en: 'Enabah connects Muslims worldwide to vetted scholars and humanitarian teams—backed by UK corporate governance, Sharia supervision, and timestamped video verification.',
+      ar: 'تربط إنابة المسلمين حول العالم بعلماء موثوقين وفرق إنسانية معتمدة—بدعم من الحوكمة البريطانية والإشراف الشرعي والتوثيق المرئي.',
+      fr: 'Enabah relie les musulmans du monde entier à des savants et équipes humanitaires agréés—avec gouvernance britannique et preuve vidéo horodatée.',
     },
     primaryCta: {
       text: {
@@ -422,7 +422,7 @@ export function HeroCarousel({ lang, onNavigate, onSelectService }: HeroCarousel
     <div
       role="region"
       aria-roledescription="carousel"
-      aria-label={isAr ? 'شرائح خدمات أمانة' : 'Amana Featured Services Carousel'}
+      aria-label={isAr ? 'شرائح خدمات إنابة' : 'Enabah Featured Services Carousel'}
       tabIndex={0}
       onKeyDown={handleKeyDown}
       onTouchStart={handleTouchStart}

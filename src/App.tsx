@@ -32,7 +32,7 @@ import { ReferralPage } from './pages/ReferralPage';
 import { ContactPage } from './pages/ContactPage';
 import { AdminPage } from './pages/AdminPage';
 
-const STORAGE_KEY = 'amana_app_state_v1';
+const STORAGE_KEY = 'enabah_app_state_v1';
 
 interface PersistedState {
   lang: Lang;
@@ -183,7 +183,7 @@ export default function App() {
 
   const handleRedeemVoucher = () => {
     if (activeVoucher || pointsBalance < 500) return;
-    setActiveVoucher('AMANA25-REF');
+    setActiveVoucher('ENABAH25-REF');
     setPointsBalance((prev) => Math.max(0, prev - 500));
   };
 

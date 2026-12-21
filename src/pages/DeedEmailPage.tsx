@@ -83,10 +83,10 @@ export function DeedEmailPage({ lang, order, onNavigate }: DeedEmailPageProps) {
 
         <p className="text-sm text-light-on-surface-variant leading-relaxed">
           {isAr
-            ? 'نشكرك على توكيل منصة أمانة. تم تسجيل عقد السَلَم بنجاح وبدأ فريقنا الميداني إجراءات التنفيذ. ستصلك التحديثات ومقطع الفيديو بالاسم ورقم الطلب عبر واتساب.'
+            ? 'نشكرك على توكيل منصة إنابة. تم تسجيل عقد السَلَم بنجاح وبدأ فريقنا الميداني إجراءات التنفيذ. ستصلك التحديثات ومقطع الفيديو بالاسم ورقم الطلب عبر واتساب.'
             : isFr
               ? 'Merci de votre confiance. Votre contrat Salam a été enregistré et notre équipe terrain a démarré la préparation. Vous recevrez les mises à jour et la preuve vidéo via WhatsApp.'
-              : 'Thank you for delegating with Amana. Your Salam Contract has been countersigned and assigned to our field coordinators. Updates and named video proof will be sent via WhatsApp and saved inside your dashboard.'}
+              : 'Thank you for delegating with Enabah. Your Salam Contract has been countersigned and assigned to our field coordinators. Updates and named video proof will be sent via WhatsApp and saved inside your dashboard.'}
         </p>
 
         <div className="flex flex-wrap items-center gap-3 pt-2 border-t border-light-outline-variant no-print">
@@ -128,7 +128,7 @@ export function DeedEmailPage({ lang, order, onNavigate }: DeedEmailPageProps) {
 
         <div className="flex items-center gap-2 text-xs text-light-on-surface-variant">
           <ShieldCheck className="w-4 h-4 text-light-primary shrink-0" aria-hidden="true" />
-          <span>Amana Delegation Services Ltd · UK Co. No. 14892034 · Timestamp: {order.dateUtc}</span>
+          <span>Enabah Delegation Services Ltd · UK Co. No. 14892034 · Timestamp: {order.dateUtc}</span>
         </div>
       </section>
 
@@ -151,15 +151,15 @@ export function DeedEmailPage({ lang, order, onNavigate }: DeedEmailPageProps) {
               <strong>To:</strong> {order.email}
             </span>
             <span>
-              <strong>From:</strong> deeds@amana.org.uk
+              <strong>From:</strong> deeds@enabah.org.uk
             </span>
           </div>
           <p className="font-bold text-light-primary text-balance">
             {isAr
-              ? `الموضوع: شكراً لتوكيلك منصة أمانة — صك قبول الطلب #${order.id}`
+              ? `الموضوع: شكراً لتوكيلك منصة إنابة — صك قبول الطلب #${order.id}`
               : isFr
-                ? `Objet : Merci pour votre délégation Amana — Acte #${order.id}`
-                : `Subject: Thank you for trusting Amana — Order Acceptance Deed #${order.id}`}
+                ? `Objet : Merci pour votre délégation Enabah — Acte #${order.id}`
+                : `Subject: Thank you for trusting Enabah — Order Acceptance Deed #${order.id}`}
           </p>
           <p>
             {isAr
@@ -168,8 +168,8 @@ export function DeedEmailPage({ lang, order, onNavigate }: DeedEmailPageProps) {
           </p>
           <p>
             {isAr
-              ? `نشكركم على ثقتكم في منصة أمانة. تم قبول طلبكم (${order.serviceTitle.ar}) وبدء إجراءات التنفيذ الميداني.`
-              : `Thank you for your trust in Amana. Your delegation for ${order.serviceTitle[lang]} has been accepted and assigned to our verified field team.`}
+              ? `نشكركم على ثقتكم في منصة إنابة. تم قبول طلبكم (${order.serviceTitle.ar}) وبدء إجراءات التنفيذ الميداني.`
+              : `Thank you for your trust in Enabah. Your delegation for ${order.serviceTitle[lang]} has been accepted and assigned to our verified field team.`}
           </p>
           <p>
             {isAr
@@ -177,7 +177,7 @@ export function DeedEmailPage({ lang, order, onNavigate }: DeedEmailPageProps) {
               : 'Attached is your official Order Acceptance Deed. Once executed, your named video link and QR-stamped certificate will be dispatched via WhatsApp and saved in your dashboard.'}
           </p>
           <p className="text-xs text-light-on-surface-variant pt-3 border-t border-light-outline-variant">
-            Amana Delegation Services Ltd · UK Co. No. 14892034
+            Enabah Delegation Services Ltd · UK Co. No. 14892034
             <br />
             71-75 Shelton Street, Covent Garden, London, WC2H 9JQ
           </p>

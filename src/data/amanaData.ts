@@ -244,9 +244,9 @@ export const SERVICES: AmanaService[] = [
       fr: 'Acquittez votre vœu obligatoire (sacrifice ou repas) intégralement distribué aux pauvres.',
     },
     fullDesc: {
-      en: 'When fulfilling a solemn vow of obedience (Nadhr), Islamic jurisprudence requires the entire sacrifice or meal to reach eligible poor recipients. Amana verifies complete hand-to-hand distribution with documented media.',
-      ar: 'عند الوفاء بنذر الطاعة، يشترط الفقه الإسلامي صرف كامل الذبيحة أو الإطعام للفقراء والمساكين. توثق أمانة التوزيع الكامل يداً بيد بالصور والفيديو.',
-      fr: 'L’accomplissement d’un vœu (Nadhr) exige que la totalité soit distribuée aux nécessiteux. Amana documente l’intégralité de la remise.',
+      en: 'When fulfilling a solemn vow of obedience (Nadhr), Islamic jurisprudence requires the entire sacrifice or meal to reach eligible poor recipients. Enabah verifies complete hand-to-hand distribution with documented media.',
+      ar: 'عند الوفاء بنذر الطاعة، يشترط الفقه الإسلامي صرف كامل الذبيحة أو الإطعام للفقراء والمساكين. توثق إنابة التوزيع الكامل يداً بيد بالصور والفيديو.',
+      fr: 'L’accomplissement d’un vœu (Nadhr) exige que la totalité soit distribuée aux nécessiteux. Enabah documente l’intégralité de la remise.',
     },
     locationLabel: {
       en: 'Verified Poor Distribution',
@@ -310,7 +310,7 @@ export const SERVICES: AmanaService[] = [
     },
     fullDesc: {
       en: 'For those unable to fast Ramadan due to lasting illness or old age, Fidyah provides a dignified, nutritious meal for each missed day, delivered directly to impoverished families with verified reports.',
-      ar: 'لمن يعجز عن صيام رمضان بسبب مرض مزمن أو كبر سن، توفر أمانة وجبة طعام متكاملة وموثقة عن كل يوم أفطره وتوصلها للأسر المحتاجة.',
+      ar: 'لمن يعجز عن صيام رمضان بسبب مرض مزمن أو كبر سن، توفر إنابة وجبة طعام متكاملة وموثقة عن كل يوم أفطره وتوصلها للأسر المحتاجة.',
       fr: 'Pour ceux qui ne peuvent jeûner en raison d’une maladie chronique ou de l’âge avancé, la Fidyah fournit un repas nutritif par jour manqué.',
     },
     locationLabel: {
@@ -399,9 +399,9 @@ export const SERVICES: AmanaService[] = [
       fr: 'Avis Juridique : Kaffarah',
     },
     shariaRulingBody: {
-      en: 'For a broken oath (Kaffarah al-Yamin), feeding ten distinct poor individuals is required. Amana distributes prepared food parcels to ten documented unique recipients and certifies completion.',
-      ar: 'يُشترط في كفارة اليمين إطعام عشرة مساكين مختلفين (أو كسوتهم)، وتتولى أمانة تسليم الطعام المجهز لعشرة مستحقين موثقين.',
-      fr: 'Pour un serment rompu, il est obligatoire de nourrir dix pauvres distincts. Amana assure et certifie cette distribution individuelle.',
+      en: 'For a broken oath (Kaffarah al-Yamin), feeding ten distinct poor individuals is required. Enabah distributes prepared food parcels to ten documented unique recipients and certifies completion.',
+      ar: 'يُشترط في كفارة اليمين إطعام عشرة مساكين مختلفين (أو كسوتهم)، وتتولى إنابة تسليم الطعام المجهز لعشرة مستحقين موثقين.',
+      fr: 'Pour un serment rompu, il est obligatoire de nourrir dix pauvres distincts. Enabah assure et certifie cette distribution individuelle.',
     },
     shariaSource: {
       en: 'Quran 5:89 · Verified Recipient Registry',
@@ -689,7 +689,7 @@ export const SERVICES: AmanaService[] = [
 
 export const INITIAL_ORDERS: OrderRecord[] = [
   {
-    id: 'AMN-2026-UK-84920',
+    id: 'ENB-2026-UK-84920',
     serviceId: 'udhiyah',
     serviceTitle: {
       en: 'Udhiyah / Qurbani — Whole Sheep',
@@ -721,7 +721,7 @@ export const INITIAL_ORDERS: OrderRecord[] = [
     thumbnail: ASSETS.udhiyah,
   },
   {
-    id: 'AMN-2026-UK-84955',
+    id: 'ENB-2026-UK-84955',
     serviceId: 'umrah',
     serviceTitle: {
       en: 'Umrah Badal Delegation',
@@ -754,7 +754,7 @@ export const INITIAL_ORDERS: OrderRecord[] = [
     thumbnail: ASSETS.umrah,
   },
   {
-    id: 'AMN-2026-UK-77219',
+    id: 'ENB-2026-UK-77219',
     serviceId: 'aqiqah',
     serviceTitle: {
       en: 'Aqiqah (2 Sheep) — Baby Layla Al-Mansoor',
@@ -787,7 +787,7 @@ export const INITIAL_ORDERS: OrderRecord[] = [
     thumbnail: ASSETS.udhiyah,
   },
   {
-    id: 'AMN-2025-UK-31044',
+    id: 'ENB-2025-UK-31044',
     serviceId: 'umrah',
     serviceTitle: {
       en: 'Umrah Badal Delegation (Makkah)',
@@ -822,8 +822,8 @@ export const INITIAL_ORDERS: OrderRecord[] = [
 
 export const INITIAL_CERTIFICATES: CertificateRecord[] = [
   {
-    id: 'AMN-2026-UK-84920',
-    orderId: 'AMN-2026-UK-84920',
+    id: 'ENB-2026-UK-84920',
+    orderId: 'ENB-2026-UK-84920',
     ritualTitle: {
       en: 'Community Water Well (Sadaqah Jariyah)',
       ar: 'حفر بئر سطحي (صدقة جارية)',
@@ -839,8 +839,8 @@ export const INITIAL_CERTIFICATES: CertificateRecord[] = [
     signedBy: 'Sheikh Dr. Abdullah Al-Harthi · UK #14892034',
   },
   {
-    id: 'AMN-2025-UK-31044',
-    orderId: 'AMN-2025-UK-31044',
+    id: 'ENB-2025-UK-31044',
+    orderId: 'ENB-2025-UK-31044',
     ritualTitle: {
       en: 'Umrah Badal Delegation (Makkah)',
       ar: 'عمرة البدل (مكة المكرمة)',
@@ -856,8 +856,8 @@ export const INITIAL_CERTIFICATES: CertificateRecord[] = [
     signedBy: 'Sheikh Dr. Abdullah Al-Harthi · UK #14892034',
   },
   {
-    id: 'AMN-2026-UK-77219',
-    orderId: 'AMN-2026-UK-77219',
+    id: 'ENB-2026-UK-77219',
+    orderId: 'ENB-2026-UK-77219',
     ritualTitle: {
       en: 'Aqiqah (2 Sheep) — Baby Layla',
       ar: 'عقيقة (خروفان) — المولودة ليلى',
@@ -890,7 +890,7 @@ export const INITIAL_TESTIMONIALS: TestimonialItem[] = [
     },
     author: { en: 'Eng. Khalid Al-Otaibi', ar: 'م. خالد العتيبي', fr: 'Ing. Khalid Al-Otaibi' },
     location: { en: 'Manchester, UK', ar: 'مانشستر', fr: 'Manchester' },
-    orderId: 'AMN-2026-8112',
+    orderId: 'ENB-2026-8112',
     image: ASSETS.umrah,
     youtubeUrl: 'https://youtube.com',
   },
@@ -903,13 +903,13 @@ export const INITIAL_TESTIMONIALS: TestimonialItem[] = [
       fr: 'Udhiyah de l’Aïd & Distribution',
     },
     quote: {
-      en: '“The clarity of the Salam Contract and receiving footage showing our exact Order ID means our family uses Amana every year.”',
-      ar: '«الشفافية في عقد السلم ووضوح التصوير مع رقم الطلب جعلت عائلتنا تعتمد أمانة كل عام.»',
+      en: '“The clarity of the Salam Contract and receiving footage showing our exact Order ID means our family uses Enabah every year.”',
+      ar: '«الشفافية في عقد السلم ووضوح التصوير مع رقم الطلب جعلت عائلتنا تعتمد إنابة كل عام.»',
       fr: '« La clarté du contrat Salam et la vidéo avec notre numéro de commande ont gagné la confiance de toute notre famille. »',
     },
     author: { en: 'Dr. Noura Al-Qahtani', ar: 'د. نورة القحطاني', fr: 'Dr Noura Al-Qahtani' },
     location: { en: 'London, UK', ar: 'لندن', fr: 'Londres' },
-    orderId: 'AMN-2026-8492',
+    orderId: 'ENB-2026-8492',
     image: ASSETS.udhiyah,
     youtubeUrl: 'https://youtube.com',
   },
@@ -928,7 +928,7 @@ export const INITIAL_TESTIMONIALS: TestimonialItem[] = [
     },
     author: { en: 'Abdulrahman Al-Dosari', ar: 'عبدالرحمن الدوسري', fr: 'Abdulrahman Al-Dosari' },
     location: { en: 'Paris, France', ar: 'باريس', fr: 'Paris' },
-    orderId: 'AMN-2026-7904',
+    orderId: 'ENB-2026-7904',
     image: ASSETS.waterWell,
     youtubeUrl: 'https://youtube.com',
   },
@@ -941,13 +941,13 @@ export const INITIAL_TESTIMONIALS: TestimonialItem[] = [
       fr: 'Fidyah & Kaffarah vérifiées',
     },
     quote: {
-      en: '“I discharged Kaffarah and Fidyah through Amana. The acceptance deed arrived in seconds, followed by distribution proof the same day.”',
+      en: '“I discharged Kaffarah and Fidyah through Enabah. The acceptance deed arrived in seconds, followed by distribution proof the same day.”',
       ar: '«أخرجت كفارة وفدية عبر المنصة، ووصلني صك قبول الطلب في ثوانٍ ثم توثيق التوزيع في نفس اليوم.»',
       fr: '« J’ai acquitté ma Fidyah et ma Kaffarah. L’acte est arrivé en quelques secondes, suivi de la preuve le jour même. »',
     },
     author: { en: 'Umm Muhammad', ar: 'أم محمد', fr: 'Umm Muhammad' },
     location: { en: 'Birmingham, UK (Text Only)', ar: 'برمنغهام (شهادة نصية)', fr: 'Birmingham (Texte)' },
-    orderId: 'AMN-2026-7018',
+    orderId: 'ENB-2026-7018',
   },
   {
     id: 'rev-5',
@@ -964,7 +964,7 @@ export const INITIAL_TESTIMONIALS: TestimonialItem[] = [
     },
     author: { en: 'Yassine Benomar', ar: 'ياسين بن عمر', fr: 'Yassine Benomar' },
     location: { en: 'Lyon, France (Text Only)', ar: 'ليون (شهادة نصية)', fr: 'Lyon (Texte)' },
-    orderId: 'AMN-2026-6620',
+    orderId: 'ENB-2026-6620',
   },
 ];
 

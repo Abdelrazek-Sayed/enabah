@@ -18,7 +18,7 @@ export function GovernancePage({ lang, campaigns }: GovernancePageProps) {
   const isAr = lang === 'ar';
   const isFr = lang === 'fr';
 
-  const generatedLink = `https://amana.org.uk/p/${partnerSlug}`;
+  const generatedLink = `https://enabah.org.uk/p/${partnerSlug}`;
 
   const handleGenerate = () => {
     const slug = orgName
@@ -58,8 +58,8 @@ export function GovernancePage({ lang, campaigns }: GovernancePageProps) {
           </h1>
           <p className="text-base text-light-on-surface-variant max-w-2xl">
             {isAr
-              ? 'تخضع كل وكالة على منصة أمانة لعقد سَلَم مكتوب وتدقيق مستقل من هيئة الرقابة الشرعية.'
-              : 'Every delegation on Amana is governed by a written Salam Contract (عقد السلم) and audited by our independent Sharia Supervisory Board.'}
+              ? 'تخضع كل وكالة على منصة إنابة لعقد سَلَم مكتوب وتدقيق مستقل من هيئة الرقابة الشرعية.'
+              : 'Every delegation on Enabah is governed by a written Salam Contract (عقد السلم) and audited by our independent Sharia Supervisory Board.'}
           </p>
         </div>
 
@@ -90,8 +90,8 @@ export function GovernancePage({ lang, campaigns }: GovernancePageProps) {
               </div>
               <p className="text-sm text-light-on-surface-variant leading-relaxed">
                 {isAr
-                  ? 'يشرف على صياغة عقد السلم ومعايير توثيق الذبح وعمرة البدل، والمراجعة الفصلية لحسابات الضمان لدى شركة Amana Delegation Services Ltd.'
-                  : 'Oversees contract wording, slaughter & Umrah Badal verification protocols, and quarterly escrow audits for Amana Delegation Services Ltd.'}
+                  ? 'يشرف على صياغة عقد السلم ومعايير توثيق الذبح وعمرة البدل، والمراجعة الفصلية لحسابات الضمان لدى شركة Enabah Delegation Services Ltd.'
+                  : 'Oversees contract wording, slaughter & Umrah Badal verification protocols, and quarterly escrow audits for Enabah Delegation Services Ltd.'}
               </p>
               <div className="p-3.5 rounded-lg bg-light-surface border border-light-outline-variant flex items-center justify-between gap-2 text-xs">
                 <span className="font-bold text-light-on-surface">
@@ -182,15 +182,15 @@ export function GovernancePage({ lang, campaigns }: GovernancePageProps) {
             <div className="bg-light-surface border border-light-outline-variant rounded-lg p-6 max-h-[460px] overflow-y-auto flex flex-col gap-4 text-sm text-light-on-surface-variant leading-relaxed">
               <p>
                 <strong className="text-light-on-surface">Article 1 — Parties &amp; Capacity:</strong>{' '}
-                This Salam Contract is entered into between the Delegator (Al-Musallim) and Amana Delegation Services Ltd (Al-Musallam Ilayh), registered in England &amp; Wales under Company No. 14892034.
+                This Salam Contract is entered into between the Delegator (Al-Musallim) and Enabah Delegation Services Ltd (Al-Musallam Ilayh), registered in England &amp; Wales under Company No. 14892034.
               </p>
               <p>
                 <strong className="text-light-on-surface">Article 2 — Capital &amp; Specification (رأس المال والمسلم فيه):</strong>{' '}
-                The Delegator pays the full agreed fee at contract execution into a segregated escrow account. Amana specifies the exact ritual (Umrah Badal, Udhiyah livestock weight/age, or Sadaqah Jariyah deliverable), execution country, and delivery window prior to settlement.
+                The Delegator pays the full agreed fee at contract execution into a segregated escrow account. Enabah specifies the exact ritual (Umrah Badal, Udhiyah livestock weight/age, or Sadaqah Jariyah deliverable), execution country, and delivery window prior to settlement.
               </p>
               <p>
                 <strong className="text-light-on-surface">Article 3 — Video &amp; Documentary Proof:</strong>{' '}
-                Amana binds itself to record timestamped video evidence announcing the beneficiary name and unique Order ID, and to issue a cryptographically verifiable Certificate bearing a QR reference upon completion.
+                Enabah binds itself to record timestamped video evidence announcing the beneficiary name and unique Order ID, and to issue a cryptographically verifiable Certificate bearing a QR reference upon completion.
               </p>
               <p>
                 <strong className="text-light-on-surface">Article 4 — Inability to Execute (التعذر):</strong>{' '}
@@ -218,8 +218,8 @@ export function GovernancePage({ lang, campaigns }: GovernancePageProps) {
           </h2>
           <p className="text-base text-light-on-surface-variant max-w-2xl">
             {isAr
-              ? 'للمساجد والمراكز الإسلامية والبنوك الإسلامية الراغبة في إتاحة خدمات أمانة الموثقة لجمهورها.'
-              : 'For Mosques, Islamic Centers, and Islamic Banks offering Amana’s verified ritual delegation to their congregations.'}
+              ? 'للمساجد والمراكز الإسلامية والبنوك الإسلامية الراغبة في إتاحة خدمات إنابة الموثقة لجمهورها.'
+              : 'For Mosques, Islamic Centers, and Islamic Banks offering Enabah’s verified ritual delegation to their congregations.'}
           </p>
         </div>
 

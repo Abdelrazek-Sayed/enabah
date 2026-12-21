@@ -47,16 +47,16 @@ export function TestimonialsPage({
         fr: `« ${quoteText.trim()} »`,
       },
       author: {
-        en: authorName.trim() || 'Amana Client',
-        ar: authorName.trim() || 'عميل أمانة',
-        fr: authorName.trim() || 'Client Amana',
+        en: authorName.trim() || 'Enabah Client',
+        ar: authorName.trim() || 'عميل إنابة',
+        fr: authorName.trim() || 'Client Enabah',
       },
       location: {
         en: consentType === 'text' ? 'Privacy Protected (Text)' : 'Verified YouTube Consent',
         ar: consentType === 'text' ? 'شهادة نصية فقط' : 'بموافقة خطية (فيديو)',
         fr: consentType === 'text' ? 'Texte confidentiel' : 'Consentement vidéo',
       },
-      orderId: orderId.trim() || 'AMN-2026-UK-84920',
+      orderId: orderId.trim() || 'ENB-2026-UK-84920',
       youtubeUrl: consentType === 'video' ? 'https://youtube.com' : undefined,
     };
     onAddTestimonial(newItem);
@@ -74,8 +74,8 @@ export function TestimonialsPage({
         <div className="max-w-2xl flex flex-col gap-3">
           <span className="text-xs font-bold text-light-secondary-container">
             {isAr
-              ? 'قناة أمانة الموثقة · آراء العملاء'
-              : 'Verified Amana Channel · Customer Voices'}
+              ? 'قناة إنابة الموثقة · آراء العملاء'
+              : 'Verified Enabah Channel · Customer Voices'}
           </span>
           <h1 className="font-headline text-2xl sm:text-4xl font-bold text-balance">
             {isAr
@@ -245,7 +245,7 @@ export function TestimonialsPage({
               required
               value={orderId}
               onChange={(e) => setOrderId(e.target.value)}
-              placeholder={isAr ? 'رقم الطلب (مثال: AMN-2026-8492)' : 'Order ID (e.g. AMN-2026-8492)'}
+              placeholder={isAr ? 'رقم الطلب (مثال: ENB-2026-8492)' : 'Order ID (e.g. ENB-2026-8492)'}
               className="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface font-mono text-sm"
             />
             <select
@@ -269,7 +269,7 @@ export function TestimonialsPage({
               required
               value={quoteText}
               onChange={(e) => setQuoteText(e.target.value)}
-              placeholder={isAr ? 'اكتب انطباعك عن الخدمة...' : 'Write your experience with Amana...'}
+              placeholder={isAr ? 'اكتب انطباعك عن الخدمة...' : 'Write your experience with Enabah...'}
               className="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface text-sm"
             />
             <button

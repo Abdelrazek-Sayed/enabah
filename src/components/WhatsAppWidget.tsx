@@ -22,10 +22,10 @@ export function WhatsAppWidget({ lang }: WhatsAppWidgetProps) {
           <div className="flex items-center justify-between mb-2">
             <span className="font-bold text-sm text-light-on-surface">
               {isAr
-                ? 'مكتب التنسيق والشرعية — أمانة'
+                ? 'مكتب التنسيق والشرعية — إنابة'
                 : isFr
                   ? 'Bureau Charia & Commandes'
-                  : 'Amana Sharia & Order Desk'}
+                  : 'Enabah Sharia & Order Desk'}
             </span>
             <button
               type="button"

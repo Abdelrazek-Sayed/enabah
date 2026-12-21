@@ -22,19 +22,19 @@ export function AboutPage({ lang, onNavigate }: AboutPageProps) {
               ? '01. نبذة عن المشروع'
               : isFr
                 ? '01. À propos du projet'
-                : '01. About Amana'}
+                : '01. About Enabah'}
           </span>
           <h1 className="font-headline text-3xl sm:text-4xl font-bold text-light-primary text-balance">
             {isAr
-              ? 'أمانة: جسر شرعي وقانوني موثوق لأداء النسك عن المسلمين حول العالم'
+              ? 'إنابة: جسر شرعي وقانوني موثوق لأداء النسك عن المسلمين حول العالم'
               : isFr
-                ? 'Amana : Un pont juridique et Charia de confiance pour vos rites'
-                : 'Amana: A Trusted Legal & Sharia Bridge for Global Ritual Delegation'}
+                ? 'Enabah : Un pont juridique et Charia de confiance pour vos rites'
+                : 'Enabah: A Trusted Legal & Sharia Bridge for Global Ritual Delegation'}
           </h1>
           <p className="text-sm sm:text-base text-light-on-surface-variant leading-relaxed">
             {isAr
-              ? 'تأسست منصة أمانة في المملكة المتحدة (شركة مسجلة برقم 14892034) لتمكين المسلمين في كل مكان من أداء العمرة والأضاحي والعقائق والنذور والفدية والكفارات وحفر الآبار وإغاثة المحتاجين عبر عقد سَلَم واحد ملزم يُدفع ثمنه كاملاً عند التعاقد.'
-              : 'Founded in the United Kingdom (Company No. 14892034), Amana enables Muslims worldwide to delegate Umrah Badal, Udhiyah, Aqiqah, vows, Fidyah, Kaffarah, water wells, and emergency aid through a single binding Salam Contract.'}
+              ? 'تأسست منصة إنابة في المملكة المتحدة (شركة مسجلة برقم 14892034) لتمكين المسلمين في كل مكان من أداء العمرة والأضاحي والعقائق والنذور والفدية والكفارات وحفر الآبار وإغاثة المحتاجين عبر عقد سَلَم واحد ملزم يُدفع ثمنه كاملاً عند التعاقد.'
+              : 'Founded in the United Kingdom (Company No. 14892034), Enabah enables Muslims worldwide to delegate Umrah Badal, Udhiyah, Aqiqah, vows, Fidyah, Kaffarah, water wells, and emergency aid through a single binding Salam Contract.'}
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
             <div className="p-4 rounded-lg bg-light-surface border border-light-outline-variant">
@@ -162,7 +162,7 @@ export function AboutPage({ lang, onNavigate }: AboutPageProps) {
             <p className="text-xs sm:text-sm text-light-on-surface-variant leading-relaxed">
               {isAr
                 ? 'دكتوراه في الفقه المقارن والمعاملات المالية الإسلامية، ومشرف على صياغة عقد السَلَم ومعايير التحقق من الذبح والتوزيع.'
-                : 'PhD in comparative Fiqh and Islamic financial contracts, overseeing Amana’s Salam Contract wording and execution verification rules.'}
+                : 'PhD in comparative Fiqh and Islamic financial contracts, overseeing Enabah’s Salam Contract wording and execution verification rules.'}
             </p>
           </article>
 
@@ -204,7 +204,7 @@ export function AboutPage({ lang, onNavigate }: AboutPageProps) {
             <p className="text-xs sm:text-sm text-light-on-surface-variant leading-relaxed">
               {isAr
                 ? 'يدير شبكة المنفذين المعتمدين في مكة المكرمة و14 دولة، ويضمن جودة التوثيق المرئي وإرسال الشهادات خلال الزمن المحدد.'
-                : 'Directs Amana’s accredited execution teams across Makkah and 14 countries, ensuring timely video proof and certificate dispatch.'}
+                : 'Directs Enabah’s accredited execution teams across Makkah and 14 countries, ensuring timely video proof and certificate dispatch.'}
             </p>
           </article>
         </div>

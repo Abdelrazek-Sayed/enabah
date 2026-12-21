@@ -12,7 +12,7 @@ interface HeaderProps {
 
 const LABELS = {
   en: {
-    brand: 'Amana | أمانة',
+    brand: 'Enabah | إنابة',
     about: 'About Us',
     services: 'Services',
     governance: 'Governance',
@@ -24,7 +24,7 @@ const LABELS = {
     admin: 'Admin Ops',
   },
   ar: {
-    brand: 'أمانة | Amana',
+    brand: 'إنابة | Enabah',
     about: 'من نحن',
     services: 'مشروعاتنا',
     governance: 'الحوكمة',
@@ -36,7 +36,7 @@ const LABELS = {
     admin: 'لوحة الإدارة',
   },
   fr: {
-    brand: 'Amana | أمانة',
+    brand: 'Enabah | إنابة',
     about: 'À propos',
     services: 'Services',
     governance: 'Gouvernance',

@@ -43,7 +43,7 @@ export function DashboardPage({
 
   // Group orders by year descending
   const years = Array.from(new Set(currentList.map((o) => o.year))).sort((a, b) => b - a);
-  const referralLink = 'https://amana.org.uk/r/TARIQ26';
+  const referralLink = 'https://enabah.org.uk/r/TARIQ26';
 
   const handleCopy = () => {
     navigator.clipboard?.writeText(referralLink).catch(() => {});
@@ -98,7 +98,7 @@ export function DashboardPage({
             </div>
             <div>
               <span className="text-xs font-bold text-light-on-surface-variant block">
-                {isAr ? 'نقاط أمانة' : isFr ? 'Points Amana' : 'Amana Points'}
+                {isAr ? 'نقاط إنابة' : isFr ? 'Points Enabah' : 'Enabah Points'}
               </span>
               <span className="font-headline text-xl sm:text-2xl font-bold text-light-secondary tabular-nums">
                 {pointsBalance.toLocaleString()} pts

@@ -15,10 +15,10 @@ export function Footer({ lang, onNavigate }: FooterProps) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 md:grid-cols-12 gap-10">
         <div className="md:col-span-5 flex flex-col gap-4">
           <div className="font-headline text-xl font-bold tracking-tight">
-            {isAr ? 'أمانة | Amana' : 'Amana | أمانة'}
+            {isAr ? 'إنابة | Enabah' : 'Enabah | إنابة'}
           </div>
           <p className="text-sm text-light-on-primary/90 leading-relaxed max-w-prose">
-            <strong className="text-white">Amana Delegation Services Ltd</strong> ·{' '}
+            <strong className="text-white">Enabah Delegation Services Ltd</strong> ·{' '}
             {isAr
               ? 'شركة بريطانية مسجلة برقم '
               : isFr
@@ -93,13 +93,13 @@ export function Footer({ lang, onNavigate }: FooterProps) {
             {isAr ? 'لوحة الإدارة ومولّد الشهادات' : isFr ? 'Console opérations admin' : 'Admin Operations & Certificates'}
           </button>
           <div className="flex items-center gap-4 pt-3 text-light-on-primary/80">
-            <button type="button" onClick={() => onNavigate('contact')} aria-label="Email Amana Support" className="hover:text-white">
+            <button type="button" onClick={() => onNavigate('contact')} aria-label="Email Enabah Support" className="hover:text-white">
               <Mail className="w-4 h-4" />
             </button>
             <button type="button" onClick={() => onNavigate('verify')} aria-label="Public Registry" className="hover:text-white">
               <Globe className="w-4 h-4" />
             </button>
-            <span className="text-xs opacity-80">© 2026 Amana Delegation Services Ltd</span>
+            <span className="text-xs opacity-80">© 2026 Enabah Delegation Services Ltd</span>
           </div>
         </div>
       </div>

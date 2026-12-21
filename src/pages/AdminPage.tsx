@@ -27,7 +27,7 @@ export function AdminPage({
   const isAr = lang === 'ar';
   const defaultOrder = orders[0];
 
-  const [genId, setGenId] = useState(defaultOrder?.id ?? 'AMN-2026-UK-84920');
+  const [genId, setGenId] = useState(defaultOrder?.id ?? 'ENB-2026-UK-84920');
   const [genRitual, setGenRitual] = useState(defaultOrder?.serviceTitle[lang] ?? 'Udhiyah / Qurbani');
   const [genCountry, setGenCountry] = useState(
     defaultOrder?.countryLabel[lang].split('—')[0].trim() ?? 'Tanzania',
@@ -52,7 +52,7 @@ export function AdminPage({
 
   const handleIssue = () => {
     const newCert: CertificateRecord = {
-      id: genId.trim() || `AMN-2026-UK-${Math.floor(10000 + Math.random() * 89999)}`,
+      id: genId.trim() || `ENB-2026-UK-${Math.floor(10000 + Math.random() * 89999)}`,
       orderId: genId.trim(),
       ritualTitle: {
         en: genRitual,
@@ -78,7 +78,7 @@ export function AdminPage({
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <span className="text-xs font-bold text-light-secondary">
-            {isAr ? 'لوحة العمليات الداخلية' : 'Amana Internal Operations Console'}
+            {isAr ? 'لوحة العمليات الداخلية' : 'Enabah Internal Operations Console'}
           </span>
           <h1 className="font-headline text-2xl sm:text-4xl font-bold text-light-on-surface mt-1">
             {isAr
@@ -339,7 +339,7 @@ export function AdminPage({
                 {isAr ? 'الختم الرقمي' : 'Digital Seal'}
               </span>
               <span className="font-bold text-xs text-light-primary">
-                {isAr ? 'معتمد · Amana UK' : 'Sealed · Amana UK'}
+                {isAr ? 'معتمد · Enabah UK' : 'Sealed · Enabah UK'}
               </span>
             </div>
           </div>

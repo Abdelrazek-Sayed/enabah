@@ -186,7 +186,7 @@ export function ContactPage({ lang, user, onLogin, onNavigate }: ContactPageProp
             {contactSuccess && (
               <p className="sm:col-span-2 p-3 rounded bg-success-container text-on-success-container text-xs font-bold">
                 {isAr
-                  ? 'تم استلام رسالتك، وسيرد عليك فريق أمانة عبر واتساب أو البريد.'
+                  ? 'تم استلام رسالتك، وسيرد عليك فريق إنابة عبر واتساب أو البريد.'
                   : 'Message received. Our London & Makkah coordinators will reply shortly.'}
               </p>
             )}
@@ -252,13 +252,13 @@ export function ContactPage({ lang, user, onLogin, onNavigate }: ContactPageProp
           <div className="text-sm text-light-on-surface-variant leading-relaxed flex flex-col gap-2.5 max-w-4xl">
             <p>
               1. {isAr
-                ? 'تخضع جميع الطلبات لأحكام عقد السَلَم المعتمد من المستشار الشرعي والقانون الإنجليزي لشركة Amana Delegation Services Ltd.'
-                : 'All delegations are governed by our Sharia-approved Salam Contract under the laws of England & Wales (Amana Delegation Services Ltd, UK Co. No. 14892034).'}
+                ? 'تخضع جميع الطلبات لأحكام عقد السَلَم المعتمد من المستشار الشرعي والقانون الإنجليزي لشركة Enabah Delegation Services Ltd.'
+                : 'All delegations are governed by our Sharia-approved Salam Contract under the laws of England & Wales (Enabah Delegation Services Ltd, UK Co. No. 14892034).'}
             </p>
             <p>
               2. {isAr
                 ? 'يلتزم الموكِّل بدفع كامل الثمن عند التعاقد، وتلتزم الشركة بالتنفيذ في الوقت الشرعي والبلد المحدد وإرسال التوثيق.'
-                : 'Full Salam capital is paid upfront into segregated escrow; Amana binds itself to execute within the contracted timeframe and provide timestamped proof.'}
+                : 'Full Salam capital is paid upfront into segregated escrow; Enabah binds itself to execute within the contracted timeframe and provide timestamped proof.'}
             </p>
           </div>
         ) : (

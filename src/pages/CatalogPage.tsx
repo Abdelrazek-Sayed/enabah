@@ -68,10 +68,10 @@ export function CatalogPage({ lang, onSelectService }: CatalogPageProps) {
           </span>
           <h1 className="font-headline text-3xl sm:text-4xl font-bold text-light-primary text-balance">
             {isAr
-              ? 'جميع خدمات أمانة العشر والأحكام الشرعية'
+              ? 'جميع خدمات إنابة العشر والأحكام الشرعية'
               : isFr
-                ? 'Les 10 Services Amana & Avis Juridiques'
-                : 'All 10 Amana Services & Sharia Rulings'}
+                ? 'Les 10 Services Enabah & Avis Juridiques'
+                : 'All 10 Enabah Services & Sharia Rulings'}
           </h1>
           <p className="text-sm sm:text-base text-light-on-surface-variant max-w-2xl">
             {isAr
