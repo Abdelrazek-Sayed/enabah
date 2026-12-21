@@ -267,7 +267,7 @@ const SLIDES: HeroSlide[] = [
       icon: 'video',
     },
     image: ASSETS.waterWell,
-    imageAlt: 'Community smiling as clean water pours from a solar-powered village water well',
+    imageAlt: 'Clean fresh water pouring from a solar-powered village water well into a stone basin',
     fallbackIcon: 'droplet',
     fallbackLabel: 'Solar Water Wells',
     kbClass: 'kb-water',
@@ -497,7 +497,10 @@ export function HeroCarousel({ lang, onNavigate, onSelectService }: HeroCarousel
           />
           <span>{activeSlide.slideTag[lang]}</span>
         </span>
-        <span className="font-mono text-xs font-semibold px-2.5 py-1 rounded-full bg-black/40 backdrop-blur-md text-white/95 border border-white/20 tabular-nums">
+        <span
+          dir="ltr"
+          className="font-mono text-xs font-semibold px-2.5 py-1 rounded-full bg-black/40 backdrop-blur-md text-white/95 border border-white/20 tabular-nums"
+        >
           {String(activeIndex + 1).padStart(2, '0')} / {String(SLIDES.length).padStart(2, '0')}
         </span>
       </div>
